@@ -1,0 +1,418 @@
+0	Main
+1	Árbol
+2	Volcán
+3	@JP
+4	Personaje
+5	Guerr.Humano
+6	Mago Elfo
+7	Clér.Gnomo
+8	Ladrón Hobbit
+9	Sirvienta Hada
+10	Obispo Diablesco
+11	Cazad.Elfo
+12	Gladi.Bes.
+13	Invocador Diabl.
+14	Valquir.Elf
+15	Señor Dragonante
+16	Samur.Enano
+17	Ninja Hobbit
+18	Apodo
+19	Luchador
+20	Hechic
+21	Presbítero
+22	Ratero
+23	Alquimista
+24	Doncel
+25	Obispo
+26	Montaraz
+27	Gladiador
+28	Roma
+29	Kannagi
+30	Invocad
+31	Valquiria
+32	Señor
+33	Samurái
+34	Ninja
+35	Icono
+36	Estado
+37	HP act.
+38	HP máx.
+39	FU
+40	INTE
+41	PIEDAD
+42	VITAL.
+43	AGILI.
+44	SUERTE
+45	Estados
+46	Sueño
+47	Veneno
+48	Paráli
+49	Silenc
+50	Confus
+51	Hechiz
+52	Petrif
+53	Maldic
+54	Muerto
+55	Ceniza
+56	Habilid.
+57	Gran maestro
+58	Resist.H
+59	Mago
+60	Clér
+61	Alquim
+62	Invoc
+63	Recup.estado
+64	Recup.turno
+65	Aliento
+66	Huida
+67	Ser mágic
+68	Muer
+69	Espí
+70	Inse
+71	Anim
+72	Quim
+73	@JP
+74	Demo
+75	@JP
+76	Guer
+77	Ladr
+78	Best
+79	Giga
+80	Ataq.elm
+81	@JP
+82	@JP
+83	@JP
+84	Sagr
+85	Oscu
+86	Def.elem
+87	Efecto e
+88	Decapi
+89	Drenaje
+90	Resist.e
+91	Sub
+92	@JP
+93	@JP
+94	@JP
+95	@JP
+96	Objetos
+97	Cura
+98	Panacea
+99	Despertador
+100	Antídoto
+101	Antiparál.
+102	Caramelo rocío
+103	Hierba calma
+104	Cristal amor
+105	Despetri
+106	Elixir vida
+107	Tarot
+108	Loco
+109	Papisa
+110	Empe
+111	Empr
+112	Amor
+113	Carr
+114	Just
+115	Ermi
+116	Fortuna
+117	El colgado
+118	Muer
+119	Temp
+120	@JP
+121	@JP
+122	Sol
+123	Juic
+124	Mund
+125	Mold.Hum
+126	Mold.Elfo
+127	Molde enano
+128	Mold.Gnomo
+129	Molde hobbit
+130	Molde de hada
+131	Molde bestia
+132	Molde diablesco
+133	Mol.Títere
+134	Molde ogro
+135	Molde goblin
+136	Comentario
+137	Mied
+138	Barad
+139	Misama
+140	Tioseed
+141	Barados
+142	Grass
+143	Ramisama
+144	Binem
+145	Mabarad
+146	Jiakara
+147	Rabinem
+148	Robuti
+149	Magrass
+150	Stoma
+151	Sorsareo
+152	Rabarad
+153	Algaize
+154	Harobuti
+155	Ragrass
+156	Jiakarad
+157	Rastoma
+158	Entelkmista
+159	Tiomente
+160	Urmakul
+161	Filia
+162	Harias
+163	Tasif
+164	Erodo
+165	Binemfi
+166	Ratasif
+167	Harobkan
+168	Zonperi
+169	Filima
+170	Roidfi
+171	Eroma
+172	Rafilima
+173	Miaeis
+174	Harobkarm
+175	Haniras
+176	Samaeis
+177	Zefefs
+178	Robkand
+179	Saidrei
+180	Filido
+181	Rizefes
+182	Saibres
+183	Imruarati
+184	Rafilido
+185	Rizefeido
+186	Razefes
+187	Pamdeun
+188	Roid
+189	Mahamaha
+190	Portol
+191	Raroid
+192	Braffi
+193	Scolek
+194	Karacha
+195	Oras
+196	Rascolek
+197	Makaracha
+198	Viffi
+199	Unihacot
+200	Pinto
+201	Raporfi
+202	Ramiarf
+203	Pendek
+204	Rapinto
+205	Rapordos
+206	Pendeacot
+207	Zeonadal
+208	Biportol
+209	Pritectrat
+210	Miasma
+211	Campana
+212	Bomba
+213	Reflejo
+214	Atraer
+215	Ventosa
+216	Eclipse
+217	Siesta
+218	Nana
+219	Pesadilla
+220	Aplastamentes
+221	Atrapalmas
+222	Viejo objet.
+223	Palabra Timold
+224	Habilidad extra
+225	Alc.∞
+226	Aspiri
+227	Contrato mons.4
+228	Contrato mons.5
+229	Contrato mons.6
+230	Contrato mons.7
+231	Desplaz. coord.Y
+232	(flotante)
+233	Cursor
+234	Cueva Tun Kuun
+235	Gruta Guatela
+236	B2F fondo
+237	Árbol Yap Gothos
+238	1F sur
+239	Galería Desaporia
+240	1F norte
+241	Hielo Degus Gira
+242	Cueva Hastrana
+243	Sótano Igdra
+244	Ruinas Rosrulie
+245	Cueva Afum Zah
+246	Mansión Ulm Zakir
+247	Tumba rl
+248	1F oeste
+249	1F este
+250	2F oeste
+251	2F este
+252	Volcán Nga Nga Magi
+253	B2F norte
+254	B2F sur
+255	Templo de Ishmag
+256	Titán guerra antig
+257	Cueva antigua
+258	Aguja Ivag
+259	Inukshuk
+260	Necrofilis
+261	Shahalon
+262	Dark Meyer
+263	Duelo solar
+264	Dark Führer
+265	Mago malvado
+266	Tigre Centauro III
+267	Tigre Centauro
+268	Yorfa
+269	4ª generación
+270	Qualia roja
+271	Qualia azul
+272	Qualia verde
+273	Qualia amar
+274	Qualia negra
+275	Sobre Hizbert
+276	Sobre dios
+277	Siervos oscuros
+278	Sobre esta tierra
+279	Mundo de los dioses
+280	Puerta del fondo
+281	Humanos y elfos
+282	La vida
+283	Parámetro
+284	Alquimist
+285	Herbol
+286	Obis
+287	Caza
+288	Glad
+289	Juglar
+290	@JP
+291	Invoca
+292	Valq
+293	Señr
+294	@JP
+295	Ninj
+296	@JP
+297	@JP
+298	@JP
+299	Neut
+300	@JP
+301	FUER
+302	PIED
+303	VITA
+304	AGIL
+305	SUER
+306	Huma
+307	Elfo
+308	Gnomo
+309	Hobbit
+310	Hada
+311	Enano
+312	Hombre bestia
+313	Dragonante
+314	Diablesco
+315	Títere
+316	Ogro
+317	Goblin
+318	Explorar
+321	Aventurero ido
+322	En la cueva Tun Kuun, de una masa que se retorcía salía un débil grito; al investigar, era un grupo de monstruos deformes. Tras vencerlos, cayó un hombre de dentro de la masa. Está trastornado y teme visiones de monstruos.
+323	Hijo monstr
+324	En el confesionario del templo Rohagra oíste a una mujer llorando. Hace años tuvo un hijo de un monstruo y lo abandonó en una cueva lejana. Esa cueva parece ser la del edicto del reino.
+325	Viejo minero
+326	En la galería Desaporia, una pesada puerta cerrada con llave bloquea el paso. Según un hombre, el viejo que tenía la llave ha desaparecido. Dicen que lo vieron entrar huyendo en la gruta de Guatela.
+327	Ladrón eterno
+328	En el B2F de la gruta, junto a un cofre, había un tipo sospechoso. Dice que no sabe abrir el cofre y que si lo abres te deja el contenido. Según él, solo quiere ver lo que hay dentro...
+329	Monstruo tesoro
+330	En la taberna de Dondun oíste un rumor: en la gruta cercana sale un monstruo con tesoros. Huyó por un agujerito por el que no cabe una persona. Si hubiera forma de llegar al otro lado, quizá lo encontrarías.
+331	Tesoro acuát
+332	En la taberna de Dondun te habló una mujer de aire noble. Dice que en la gruta del lago subterráneo hay un monstruo que esconde una joya en su cuerpo y quiere que se la consigas. Se lo ha pedido a varios; el primero que llegue se lleva la recompensa.
+333	Vida brota
+334	En el gran árbol Yap Gothos salvaste a un hada herida. Te dijo algo enigmático: "Si ves a otros de los nuestros, no les hables con confianza. Las vidas que brotaron solas no son de los nuestros, son monstruos"...
+335	Savia luz
+336	En el gran árbol Yap Gothos conociste a un hombre que dice ser boticario. Busca la savia de un árbol especial para curar una epidemia: una savia brillante que se saca de Yap Gothos. Si se la llevas, te dará algo bueno.
+337	Madera dura
+338	Al entrar en la posada de Hosburn, el posadero te detuvo. Quiere reformar el almacén alquímico, pero la madera de los alrededores del reino es mala. Te pregunta si sabes dónde hay madera resistente. Si se la llevas, ampliará gratis tu espacio del almacén.
+339	Árbol madre
+340	En el sótano de Yap Gothos encontraste un hada moribunda. Dijo que algo controla a su madre y murió. ¿Será esa la razón de que el gran árbol esté lleno de monstruos?
+341	Niños raptados
+342	En la plaza de la aldea Igdra te habló una mujer angustiada. En pleno pánico, contó que los goblins del gran árbol Yap Gothos se han llevado a varios niños. Desesperada, pidió ayuda a los aventureros.
+343	Ver al cura
+344	Informaste al reino sobre la cueva Tun Kuun. El agujero de la cueva conecta al fondo con la galería de una aldea remota. Te aconsejaron visitar primero al sacerdote de esa aldea para obtener información.
+345	Fin criado
+346	En la galería Desaporia encontraste a un joven tirado. Casi sin aliento, tiene la garganta quemada y pide agua.
+347	No volvió
+348	En la plaza de Igdra te habló una mujer. Su marido se fue y no ha vuelto. Iba siempre a la iglesia, no bebía y trabajaba honradamente. El sacerdote de esa iglesia también ha desaparecido.
+349	Gemelo
+350	En la cueva de hielo Degus Gira conociste a un guerrero. Dice que un compañero de confianza lo atacó de pronto. Al entrar en la cueva parecía otra persona.
+351	Mercader de pieles
+352	En la plaza de Igdra te habló un mercader sospechoso. Quiere pieles del tirano nasal, un monstruo de la cueva Degus Gira. Si le llevas unas cinco, te pagará.
+353	Prueba hielo
+354	En lo hondo de Degus Gira había un enorme carámbano y junto a él un anciano misterioso. Dice que en el carámbano hay tres monstruos sellados. El sello se rompe y hay que vencerlos mientras siguen débiles.
+355	Busca al hijo
+356	En Igdra te habló un hombre de mediana edad. Quiere que busques a su hijo, que fue a la cueva del viento de Hastrana. Su hijo lleva camisa blanca y capa negra.
+357	Llanto viento
+358	Al entrar en la cueva Hastrana viste a un hombre alterado. Dice que dentro se oye todo el rato algo como un llanto y que huye asustado. Si escuchas, entre el viento se oye de verdad algo como un llanto...
+359	Hada que pide
+360	En la cueva Hastrana, un hada llegó volando y te habló. Una compañera suya ha desaparecido en la cueva. No la encuentra por ningún lado. ¿Se habrá perdido en lo hondo?
+361	Recuerdo
+362	En la cueva Hastrana, una mujer, quizá maga, buscaba algo con apuro. Perdió aquí un objeto que heredó de su madre. ¿Se podrá encontrar algo perdido en estos agujeros tan hondos...?
+363	Piedra dura
+364	Al entrar en la posada de Hosburn, el posadero te detuvo. Quiere ampliar más el almacén y ahora busca piedra resistente. Como con la madera, si se la llevas, ampliará gratis tu espacio.
+365	Chico raro
+366	Informaste al reino de lo ocurrido en la galería Desaporia. El triste final del sacerdote entristeció a todos, pero quedó un gran misterio. Para investigar al chico del que hablaba, el reino te pidió revisar la iglesia de Igdra.
+367	Amada sacrificada
+368	En el confesionario del templo Rohagra se confesó un hombre abatido. En una aldea lejana, por miedo a una secta, los aldeanos entregaron un sacrificio para frenarla. El hombre era el prometido de la víctima...
+369	Ritual malo
+370	En el sótano de la iglesia de Igdra había una estatua con cabeza de cabra sobre una mesita. A su alrededor se juntaba algo como rencor: un ritual de la secta. ¿De qué se tratará...?
+371	Desapariciones
+372	Cerca de la entrada de las ruinas Rosrulie conociste a un guerrero. Dice que la gente de las aldeas cercanas desaparece sin parar. Sospecha de las ruinas, pero al oír los gritos del fondo se quedó paralizado.
+373	Clan caído
+374	En la taberna de Dondun te habló un erudito. Investiga el clan que vivía en las ruinas Rosrulie. Quiere estudiar el dios que causó su caída y te pide traer algo que sirva de pista.
+375	Mujer llora
+376	En las ruinas Rosrulie, una joven lloraba tapándose la cara. Dice que por error pactó con el dios maligno venerado allí. Aferrada a una pequeña esperanza, te pide destruir el altar del pacto.
+377	Obra maestra
+378	En la tienda Judgebol te habló un herrero que forja las armas de la tienda. Ha trabajado muchos minerales, pero quiere probar uno que nunca haya forjado. Te pide que lo encuentres.
+379	Enemigo de Él
+380	Explorando la cueva Afum Zah, con un temblor apareció un monstruo enorme. Hablando a trozos, dijo que sois enemigos de "Él". ¿Quién será "Él"...? Desde luego, no alguien amistoso.
+381	Vasija luz
+382	En el B2F de la cueva Afum Zah te atacó un gran monstruo de luz. Al vencerlo, había una vasija que brillaba tenue. No sabes qué es, pero te la llevaste.
+383	Come dinero
+384	En la taberna de Dondun te habló un desconocido. En la cueva Afum Zah sale un monstruo que da dinero y te propone cazarlo. Come metal, sobre todo monedas. Quien aporte más monedas se lleva más parte.
+385	Esfera rota
+386	En el templo Rohagra te habló un hombre con un niño en brazos. El niño tiene una enfermedad desconocida, y una esfera que dejó su esposa desaparecida se apaga y agrieta con ella. Desesperado, te la confió.
+387	Mansión clérigo
+388	Al informar de lo del sótano de Igdra, el rey reunió a los sabios. Uno de ellos te pidió investigar la mansión del sacerdote. Sirvió al reino, pero difundió en secreto la herejía y conspiró contra el reino, por lo que fue ejecutado.
+389	Elixir cura
+390	En la taberna de Dondun te habló con desprecio un hombre rico. Busca un elixir que cura cualquier enfermedad. Dicen que lo tenía el sacerdote del reino.
+391	Muñeca rota
+392	En un cuarto de la mansión de Ulm Zakir había una muñeca de ojos grandes hecha pedazos. Sus enormes ojos te miraban como si fueran a hablarte...
+393	Presencia
+394	El sótano de la mansión de Ulm Zakir es como una mazmorra, con instrumental y útiles de tortura. Solo imaginar para qué se usaba da escalofríos. Mientras explorabas, notaste una presencia siniestra detrás...
+395	Maldición
+396	Explorando la tumba real, algo te atacó con gran sed de sangre. Pero era invisible y no pudiste repelerlo. ¿Será el espíritu de alguien atado a la tumba...?
+397	Mal augurio
+398	En la tumba real conociste a un anciano misterioso. Te pidió examinar un ataúd del fondo: dentro hay una losa con una esfera y quiere saber de qué color es.
+399	Flor de Igan
+400	En la taberna de Dondun te habló un tipo sospechoso con túnica negra y capucha. Busca una flor roja llamada Igan. Es un encargo de un noble y debe ser secreto. Si la encuentras, llévala a la aldea Igdra.
+401	Busca espada
+402	Explorando la tumba real viste a alguien cubierto con una túnica que murmuraba dando vueltas. Al escuchar, parecía buscar una espada.
+403	Chica raptada
+404	En el volcán Nga Nga Magi conociste a unos aventureros heridos. Vinieron a rescatar a una chica raptada por monstruos, pero el volcán los ha vencido y están al límite. Moribundos, te pidieron rescatarla en su lugar.
+405	El sellado
+406	En el volcán Nga Nga Magi encontraste una gran roca llena de letras antiguas. Al escuchar cerca, desde dentro una voz pedía ayuda.
+407	Mercader de corazón
+408	En la plaza de Igdra te habló el mercader sospechoso de antes. Si echas la piedra brillante en la fuente de fuego del volcán Nga Nga Magi, sale un monstruo. Ahora quiere su corazón.
+409	Bruja volcán
+410	En el campo de entrenamiento te habló un soldado al servicio de un noble. Una bruja que debían eliminar se escondió en el volcán Nga Nga Magi. Te pide unirte a la caza. Si aceptas, hay adelanto.
+411	Acero duro
+412	Al entrar en la posada de Hosburn, el posadero te detuvo. Quiere ampliar aún más el almacén y ahora busca acero resistente. Esta vez pensaba pedírtelo desde el principio. Otra vez ampliará gratis tu espacio.
+413	Templo subt.
+414	Al informar de la mansión de Ulm Zakir, recibiste nueva información. Siguiendo los lugares con monstruos y los pasajes, van hacia el reino. Bajo el reino hay un templo para rezar a los dioses; el rey te ordenó investigarlo.
+415	Campanadas
+416	En el templo de Ishmag encontraste una campana siniestra, cubierta de óxido azul y sin señales de uso. Tenía grabado: "Cuando suenen trece campanadas, despertaré".
+417	Araña
+418	En la taberna de Dondun oíste cuchichear a unos ciudadanos. En el reino sale una araña devoradora. Ya hay varias víctimas.
+419	Bella presa

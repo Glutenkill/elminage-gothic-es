@@ -1,0 +1,74 @@
+diff --git a/Core/Config.cpp b/Core/Config.cpp
+index e492fb6..c6fdd39 100644
+--- a/Core/Config.cpp
++++ b/Core/Config.cpp
+@@ -331,7 +331,7 @@ static const ConfigSetting generalSettings[] = {
+ 	ConfigSetting("PauseExitsEmulator", &g_Config.bPauseExitsEmulator, false, CfgFlag::DONT_SAVE),
+ 	ConfigSetting("PauseMenuExitsEmulator", &g_Config.bPauseMenuExitsEmulator, false, CfgFlag::DONT_SAVE),
+ 
+-	ConfigSetting("DumpFileTypes", &g_Config.iDumpFileTypes, 0, CfgFlag::PER_GAME),
++	ConfigSetting("DumpFileTypes", &g_Config.iDumpFileTypes, 7, CfgFlag::PER_GAME),
+ 
+ 	ConfigSetting("FullscreenOnDoubleclick", &g_Config.bFullscreenOnDoubleclick, true, CfgFlag::DONT_SAVE),
+ 	ConfigSetting("ShowMenuBar", &g_Config.bShowMenuBar, true, CfgFlag::DEFAULT),
+diff --git a/GPU/Software/SoftGpu.cpp b/GPU/Software/SoftGpu.cpp
+index 7797fb4..fe3017d 100644
+--- a/GPU/Software/SoftGpu.cpp
++++ b/GPU/Software/SoftGpu.cpp
+@@ -1,3 +1,4 @@
++#include <string>
+ // Copyright (c) 2012- PPSSPP Project.
+ 
+ // This program is free software: you can redistribute it and/or modify
+@@ -854,6 +855,38 @@ void SoftGPU::Execute_Prim(u32 op, u32 diff) {
+ 	if (count == 0)
+ 		return;
+ 	FlushImm();
++	if (gstate.isTextureMapEnabled()) {
++		static std::set<uint64_t> seenTex;
++		uint64_t key = ((uint64_t)gstate.getTextureAddress(0) << 16) | (gstate.texformat & 0xF) << 8 | (gstate.texsize[0] & 0xff);
++		if (seenTex.insert(key).second) {
++			FILE *tf = fopen("/tmp/texlog.txt", "a");
++			if (tf) { fprintf(tf, "%08x fmt=%d w=%d h=%d bw=%d clut=%08x\n", gstate.getTextureAddress(0), gstate.getTextureFormat(), gstate.getTextureWidth(0), gstate.getTextureHeight(0), gstate.texbufwidth[0] & 0x7ff, gstate.getClutAddress()); fclose(tf); }
++		}
++	}
++	// Registro de coordenadas UV de cada primitiva texturizada (para saber qué trozo de textura se usa)
++	if (gstate.isTextureMapEnabled() && (gstate.vertType & GE_VTYPE_IDX_MASK) == 0 && count <= 64) {
++		u32 vt = gstate.vertType; int tc = vt & 3, col = (vt >> 2) & 7, nrm = (vt >> 5) & 3, pos = (vt >> 7) & 3, wt = (vt >> 9) & 3, nw = ((vt >> 14) & 7) + 1;
++		static const int tsz[4] = {0, 1, 2, 4}; static const int csz[8] = {0, 0, 0, 0, 2, 2, 2, 4};
++		int off = 0, maxa = 1, tco = -1;
++		auto al = [&](int a) { if (a > maxa) maxa = a; off = (off + a - 1) / a * a; };
++		if (wt) { al(tsz[wt]); off += tsz[wt] * nw; }
++		if (tc) { al(tsz[tc]); tco = off; off += tsz[tc] * 2; }
++		if (col) { al(csz[col]); off += csz[col]; }
++		if (nrm) { al(tsz[nrm]); off += tsz[nrm] * 3; }
++		if (pos) { al(tsz[pos]); off += tsz[pos] * 3; }
++		al(maxa); int stride = off;
++		if (tco >= 0 && Memory::IsValidAddress(gstate_c.vertexAddr)) {
++			static std::set<std::string> seenUV;
++			const u8 *vp = Memory::GetPointer(gstate_c.vertexAddr);
++			char buf[4096]; int n = snprintf(buf, sizeof(buf), "%08x p%d ", gstate.getTextureAddress(0), (int)prim);
++			for (u32 k = 0; k < count && n < 4000; k++) {
++				const u8 *v = vp + k * stride + tco; float u, w;
++				if (tc == 1) { u = v[0]; w = v[1]; } else if (tc == 2) { u = *(const u16 *)v; w = *(const u16 *)(v + 2); } else { u = *(const float *)v; w = *(const float *)(v + 4); }
++				n += snprintf(buf + n, sizeof(buf) - n, "%g,%g ", u, w);
++			}
++			if (seenUV.insert(buf).second) { FILE *tf = fopen("/tmp/uvlog.txt", "a"); if (tf) { fprintf(tf, "%s\n", buf); fclose(tf); } }
++		}
++	}
+ 
+ 	if (!Memory::IsValidAddress(gstate_c.vertexAddr)) {
+ 		ERROR_LOG_REPORT(Log::G3D, "Software: Bad vertex address %08x!", gstate_c.vertexAddr);
+diff --git a/headless/Headless.cpp b/headless/Headless.cpp
+index 6a49227..2c9f552 100644
+--- a/headless/Headless.cpp
++++ b/headless/Headless.cpp
+@@ -505,7 +505,7 @@ int main(int argc, const char* argv[])
+ 	coreParameter.pixelHeight = 272;
+ 	coreParameter.fastForward = true;
+ 
+-	g_Config.iDumpFileTypes = 0;
++	g_Config.iDumpFileTypes = 7;
+ 	g_Config.bEnableSound = false;
+ 	g_Config.bFirstRun = false;
+ 	g_Config.bIgnoreBadMemAccess = true;  // NOTE: A few tests rely on this, which is BAD: threads/mbx/refer/refer , threads/mbx/send/send, threads/vtimers/interrupt

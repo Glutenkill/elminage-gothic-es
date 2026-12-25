@@ -1,0 +1,325 @@
+0	Dar 1000x de experiencia
+1	¿Tirar algún objeto?
+18	 enviado.
+19	 : receta aprendida.
+20	 perdido.
+21	 obtenido.
+22	 : renuncias a ello.
+23	 : no puedes llevarlo.
+24	 : ¿tirarlo?
+26	"¿Tienes valor para retarlos?"
+27	"¿Y de qué color era la esfera?"
+28	"¿Buscas algo?"
+29	"¿Qué quieres?"
+30	"¿Rompo el sello y vas al segundo?"
+31	"¿Rompo el sello y vas a por el último?"
+33	No
+34	Cueva antigua: añadida al mapa.
+39	Aquí se puede salir del lago. ¿Salir?
+40	Aquí se puede bucear en el lago. ¿Bucear?
+42	Salir sin más
+43	: ¿comprar los trastos?
+44	¿qué os parece?"
+45	: ¿teletransportar a la entrada?
+46	: ¿romper la espada?
+47	: ¿derretir la pared?
+48	: ¿cavar aquí?
+49	: ¿golpear?
+50	: ¿derretir el hielo?
+51	así que..."
+52	¿Qué haces?
+53	¿De qué lado te pones?
+55	Usar
+56	¿atributos?
+58	¿cuántos?
+59	Sí
+60	Sí -> cueva Afum Zah
+61	a
+62	Apartarse y esperar
+63	¿Se lo das?
+68	Cueva Afum Zah: añadida al mapa.
+69	¿Coger el anj?
+70	Flor de Igan obtenida.
+71	Aldea Igdra: añadida al mapa.
+72	Sótano de Igdra: añadido al mapa.
+73	Templo de Ishmag: añadido al mapa.
+74	Aguja Ivag: añadida al mapa.
+75	Mansión de Ulm Zakir: añadida al mapa.
+76	Atacar a Ajil
+77	Rematar a Ajil
+78	Traicionar a Ajil
+79	Elige un personaje
+82	Gruta Guatela: añadida al mapa.
+83	Mineral granio obtenido.
+85	Hay un interruptor. ¿Pulsarlo?
+88	Tablilla Astrea obtenida.
+89	Tablilla Iris obtenida.
+90	Tablilla Irene obtenida.
+91	Tablilla Eunomia obtenida.
+92	Tablilla Egeria obtenida.
+93	Tablilla Ceres obtenida.
+94	Tablilla Juno obtenida.
+95	Tablilla Palas obtenida.
+96	Tablilla Partenope obtenida.
+97	Tablilla Higía obtenida.
+98	Tablilla Flora obtenida.
+99	Tablilla Psique obtenida.
+100	Tablilla Hebe obtenida.
+101	Tablilla Vesta obtenida.
+102	Tablilla Metis obtenida.
+103	Tablilla Victoria obtenida.
+105	Cueva Tun Kuun: añadida al mapa.
+110	Hielo Degus Gira: añadido al mapa.
+111	Galería Desaporia: añadida al mapa.
+121	Cueva Hastrana: añadida al mapa.
+125	Forma un grupo.
+130	¿Lo guardas?
+132	Mineral Meldo obtenido.
+133	Árbol Yap Gothos: añadido al mapa.
+137	¿Cambiar el índice de objetos raros?
+139	Ruinas Rosrulie: añadidas al mapa.
+141	Volcán Nga Nga Magi: añadido al mapa.
+142	Atacar a Vani
+143	Rematar a Vani
+144	Traicionar a Vani
+145	Volver atrás
+146	Madera resistente obtenida.
+147	Piedra resistente obtenida.
+148	Acero resistente obtenido.
+149	¿Mirar dentro?
+150	Mujer espera
+151	¿Examinar la almeja?
+152	todos
+153	Ser
+154	Acercarse
+155	Huma
+156	Rumor araña
+160	Ahora no hay nadie.
+161	¿Alguien más bebe?
+162	Separar
+163	Recluta
+165	¿Talar?
+166	¿Tirar algún objeto?
+167	No hacer
+168	Crear
+170	 no se pudo enviar.
+171	 obtenido.
+172	 : renuncias a ello.
+173	 no te cabe.
+174	 quedan.
+175	 enviado.
+176	¿Romper la estatua?
+177	Vasija luz obtenida.
+178	Savia brillante obtenida.
+179	Te dan a la fuerza la piedra.
+180	¿Echar la piedra?
+182	¿Cortarla?
+183	Avanzar
+185	¿Sacar la espada?
+186	Fuerte
+187	Débil
+188	Salvarla y llevarla
+189	Ayudar
+190	¿Qué pones al sur?
+191	¿Quemar los huevos?
+192	Aparece un monstruo amistoso. ¿Luchar?
+194	Titán guerra antigua: añadido al mapa.
+197	Mineral sin nombre obtenido.
+198	Bardo
+199	Callar
+200	Decir
+203	Tendero
+205	Respuesta
+206	Pelear
+207	Aventureros cotillas
+210	Agua del lago obtenida.
+212	¿Hablarle?
+213	Bastón mutante obtenido.
+215	Manjar del árbol obtenido.
+216	Esqueleto archimago obtenido.
+217	Mano der. archimago obtenida.
+218	Pie der. archimago obtenido.
+219	Mano izq. archimago obtenida.
+220	Pie izq. archimago obtenido.
+221	Costillas archimago obtenid.
+222	Esternón archimago obtenido.
+223	Columna archimago obtenida.
+224	Cráneo archimago obtenido.
+225	Pelvis archimago obtenida.
+226	Ventanita
+229	¿Acercarte a la mujer?
+230	Padre e hijo
+231	¿Te llevas a los niños?
+232	Erudito
+233	Llave del tesoro obtenida.
+234	Posadero
+235	Acercarse
+238	Bajo el suelo hay escala. ¿Bajar?
+240	Llave mina obtenida.
+242	Collar de madre obtenido.
+243	Arrepentido
+246	Mercader
+247	Padre busca
+249	Madres angustiadas
+251	Elige a quién confesar.
+252	Confes
+253	Luch
+254	No luchar
+255	Huiste del combate.
+256	¡Victoria!
+260	Vlvr
+262	Entrenar
+263	¿Coger guantes?
+264	Rechazar
+265	Aceptar
+266	Espejo de almas obtenido.
+269	¿Cogerlo?
+270	Elige el objeto que vas a tirar.
+271	¿Recolectar?
+272	¿Extraer?
+273	No
+281	Sol
+282	Nubl
+285	Sin tasar
+286	¿Coger el libro?
+287	¿Leer el libro?
+288	Plaza
+289	Iglesia
+290	¿Coger el bastón?
+291	¿Qué pones al este?
+293	Hay una escala. ¿Subir?
+294	Hay una escala. ¿Bajar?
+295	¿Coger el garrote?
+296	¿Abrir el ataúd?
+297	¿Recoger la savia?
+301	Dejar
+302	¿Coger el arma?
+303	Tónico obtenido.
+304	¿Coger agua?
+305	¿Coger agua?
+313	Mujer llora
+314	Avisar
+315	Llave mansión obtenida.
+316	Perla carmesí obtenida.
+317	¿Estáis listos?
+318	¿Bucear y examinar?
+319	¿Bucear?
+320	Agua clara obtenida.
+321	Agua sucia obtenida.
+322	Corazón de fuego obtenido.
+323	Ignorar
+324	Callarse
+325	Herrero experto
+326	Llave celda obtenida.
+327	Tumba real: añadida al mapa.
+329	Colgante ámbar obtenido.
+330	Llave lapislázuli obtenida.
+332	Hablar
+334	¿Darle agua clara al hombre?
+335	¿Darle agua sucia al hombre?
+336	¿Acercarte a él?
+338	¿Excavar?
+339	Estatua de mujer obtenida.
+340	Cambiar por la de mujer
+341	Devolver la estatua mujer
+342	Llevar la de mujer
+343	¿Talar a cien?
+344	¿Recoger cien?
+345	¿Extraer cien?
+347	¿Sacar el pilar?
+348	Espejo roto obtenido.
+349	¿Rezar?
+351	Elixir sacerdote obtenido.
+352	¿Dar el elixir?
+353	Cura
+354	¿Romper el altar?
+355	Elige la planta a la que ir.
+356	Acercarse
+357	Marchar
+358	Elige 2 materiales.
+359	Mezclar
+360	No contar
+361	Contar
+363	Pincel o
+364	Botas de oveja obtenidas.
+365	@JP
+366	@JP
+367	Amuleto viejo obtenido.
+368	Colmena rica obtenida.
+369	Libro del héroe obtenido.
+371	Sin herboristería no puedes mezclar.
+372	¿Mirar más la crisálida?
+374	Hombre rico
+375	Elige lo que quieres refinar.
+376	¿Qué pones al oeste?
+377	¿Tocarlo?
+378	Instru
+379	¿Hablarle?
+380	Hablar
+381	No aceptar
+382	Aceptar
+383	¿Quién paga?
+384	¿Quién la abre?
+385	¿Quién bebe?
+388	¿Examinarlo?
+389	No mirar
+390	¿Examinar?
+391	Examin
+392	No puedes mezclar ahora.
+393	¿Mezclar?
+395	Elige una receta.
+396	Elige cómo mezclar.
+397	Necesitas 2 materiales o más.
+398	Misterio
+399	Hombre pobre
+400	Retrato de dama obtenido.
+401	Soldado de un noble
+403	¿Comprar?
+404	Libro tapas rojas obtenido.
+405	Rojo
+407	¿Acercarte y mirar?
+408	¿Acercarte?
+410	¿Acabar con él?
+411	Esfera agrietada obtenida.
+412	Llevar
+413	Elixir destino obtenido.
+414	¿Dar el elixir?
+415	Tabernero
+416	Guardapelo de plata obtenido.
+417	El almacén estaba lleno.
+418	Alquimis
+419	Herrer
+420	Abierto
+421	Hay una puerta cerrada.
+422	No se abrió
+423	¿Sacar la llave?
+424	¿Te guardas el espejo?
+425	¿Coger el espejo?
+426	Tasado
+427	¿Abrirlo?
+429	¿Luchar?
+430	Alguien se acurruca en un rincón.
+435	Azul
+436	Elige una opción.
+437	Muñeca sin cabeza obtenida.
+438	Aerolito obtenido.
+439	¿Beber?
+440	Dama noble
+441	Cazar a la bruja
+442	¿Acercarte al monstruo?
+443	Ojo del monstruo obtenido.
+444	¿Dejar al monstruo?
+446	Llave de oro obtenida.
+447	¿Beber el agua negra?
+448	Estatua pez obtenida.
+449	Cambiar por la de pez
+450	Devolver la estatua pez
+451	Llevar la de pez
+452	Hombre negro
+453	Ryuteki obtenido.
+456	1º
+464	2º
+465	3º
+467	4º
+468	5º
+470	6º

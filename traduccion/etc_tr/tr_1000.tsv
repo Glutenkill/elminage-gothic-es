@@ -1,0 +1,198 @@
+728	Ver objetos vendidos a la tienda.
+824	Introduce el nombre. ※Pon al menos un carácter que no sea espacio
+899	Grupo con la aventura en pausa. Puede seguir.
+936	Cambia la pantalla de arriba con la de abajo
+978	Cambia el nombre del hechizo
+978	Renombra el hechizo.
+1001	Defecto
+1002	Devuelve todas las opciones, nombres de hechizos incluidos, al inicio.
+1004	Ajustes generales.
+1006	Ajustes del combate.
+1008	Mazmorra
+1009	Ajustes dentro de la mazmorra.
+1011	Devuelve todo a los valores por defecto.
+1013	Hechizos
+1014	Puedes poner nombre a los hechizos.
+1016	Libro NE
+1017	Ventajas al introducir contraseñas.
+1020	Ajustes de Face Load y Style Load.
+1023	Ingreso automático en el templo de quien vuelva al pueblo con estados graves.
+1026	Al importar datos de Face Load en BMP, si el azul se trata como color transparente.
+1029	Al importar datos de Style Load en BMP, si el azul se trata como color transparente.
+1032	Mostrar la imagen de estilo en la pantalla de estado del personaje.
+1035	Mostrar la imagen de estilo en combate.
+1038	Importar datos de Face Load desde el Memory Stick.
+1041	Importar datos de Style Load desde el Memory Stick.
+1044	Importar datos de Sound Load desde el Memory Stick.
+1047	Cargar y exportar datos de Dungeon Load con el Memory Stick.
+1050	Instalar datos.
+1053	Contraseña del Libro Nueva Era.
+1056	Elige dónde importar. Cuadrado: cambiar datos. Triángulo: borrar datos.
+1058	Elige los datos a importar.
+1064	Elige la canción a cambiar. Triángulo: volver a la original.
+1066	Elige los datos de sonido a importar.
+1068	Elige el volumen a ajustar.
+1070	Arriba/abajo: ajusta el volumen. Triángulo: volver al ajuste original.
+1073	Elige los datos.
+1075	Exporta los datos elegidos a la carpeta de intercambio. Los datos de esa carpeta se perderán.
+1077	Importa los datos de la carpeta de intercambio. Los datos del sitio elegido se pierden.
+1080	Introducir contraseña.
+1081	Contraseña
+1082	Introduce la contraseña.
+1084	Ajuste del uso de los efectos del Libro.
+1085	Camp
+1088	Brújula
+1089	Ajustar la brújula.
+1091	Valios
+1092	Ver tus objetos valiosos.
+1094	Buscar gente
+1095	Busca grupos en pausa o aniquilados dentro de la mazmorra.
+1098	Fama
+1099	Ofrecer fama a la brújula.
+1101	Búsqueda
+1102	Te falta fama o no hay nada en el radio de búsqueda.
+1103	Te falta fama o no hay anillos en el radio de búsqueda.
+1106	La brújula apunta a todos los altares.
+1108	Fijar el objetivo a buscar.
+1109	Valiosos
+1112	Valiosos
+1113	Tus objetos valiosos.
+1115	No tienes objetos valiosos
+1116	Hallado
+1119	Gente hallada
+1120	Has encontrado a gente.
+1121	Encontrados
+1124	Tras hallar
+1125	¿Dónde colocas al hallado?
+1126	Nadie encontrado
+1129	No se encontró a nadie.
+1131	Aquí no puedes reunirte con otros.
+1132	Buscando gente
+1134	Buscando compañeros...
+1136	Fallo skill
+1137	No hay monstruos invocados.
+1138	Pacto hecho
+1139	El monstruo empezó su segunda vida como aventurero.
+1142	Guardar
+1143	Guarda la partida actual.
+1145	Pausar
+1146	Deja al grupo aquí en espera y vuelve al reino.
+1148	Mostrar las opciones.
+1150	En esta planta no se puede guardar.
+1152	En esta planta no se puede pausar.
+1154	Aquí no se pueden lanzar hechizos.
+1157	Elige una orden. X: ataque total. R: repetir órdenes.
+1158	Elige una orden. Triángulo: ataque total. R: repetir orden.
+1161	Elegir enemigo
+1162	Elige a quién atacar.
+1165	Elegir habilidad
+1166	Elige la habilidad a usar.
+1168	Objetos lucha
+1171	Cambiar equipo
+1172	Elige qué equipo cambiar.
+1175	Proteger
+1176	Elige a quién proteger.
+1180	Tarot en lucha
+1181	Elige la carta de tarot a usar.
+1183	No hay enemigos que elegir.
+1184	No ves al enemigo.
+1186	¡Oscuridad total!
+1189	Elige una orden.
+1192	¿Quién mira la trampa?
+1195	¿Quién la desarma?
+1198	Elige la trampa.
+1199	Mapa total
+1201	X: mostrar la leyenda.
+1202	Triángulo: ver leyenda.
+1204	X: mostrar el mapa normal.
+1205	Triángulo: ver mapa normal.
+1206	Tinieblas
+1208	A oscuras, solo un hechizo muestra el mapa
+1209	A oscuras no puedes abrir el mapa sin usar un hechizo.
+1210	No tienes dinero
+1211	No está en la bolsa
+1212	No hay objetos que desmaldecir o reparar
+1213	No tienes objetos que se puedan vender
+1214	No puedes ordenar el tarot
+1215	Debería poder ir
+1216	No puedes ir a la galería
+1217	No puedes ir a la historia escrita
+1218	No puedes ir al mapa del mundo
+1220	No hay objetos malditos
+1222	No hay objetos que reparar
+1223	No hay objetos de bolsa
+1224	No hay cartas de tarot
+1225	No se puede sacar
+1226	No sabe forjar
+1227	No sabe alquimia
+1228	No sabe deshacer
+1230	Para dar, elige un objeto. Para recibir, espera sin hacer nada.
+1231	Detalles del objeto
+1232	[Arm]Suma daño
+1233	[Def]Baja AC
+1234	[Arm]Sin límite princ.
+1235	[Arm]Sin lím.alcance
+1236	Sin maldi
+1237	Sin lím.carácter
+1238	Sin límite raza
+1239	Categor.
+1240	Reserva
+1241	Es
+1242	Espada larga
+1243	?Esp
+1244	Esp.cien
+1245	Espada inocente
+1246	Hoja batidora
+1247	Hoja carmesí
+1248	Esp.oxidad
+1249	Hoja lunar
+1250	Espada vie
+1251	Saga Bringer
+1252	Espada imperial
+1253	Lævateinn
+1254	Sable malo
+1255	Evil Calibur
+1256	Espada corta
+1257	Esp.hues
+1258	Esp.rayo
+1259	Mata dragones
+1260	Florete calma
+1261	Espada roma
+1262	Florete loco
+1263	Palindroma
+1264	Scourge
+1265	Estoque plata
+1266	Claíomh Sol
+1267	Espada antigua
+1268	Espíri
+1269	Claymore
+1270	Espada tajante
+1271	Flamberge
+1272	Sagr
+1273	Esp.Rey
+1274	Espada Barios
+1275	Esp.Sol
+1276	Espada ogro
+1277	Hipercue
+1278	Helada
+1279	Gram
+1280	Tesoro inf
+1281	Dragón
+1282	Daga
+1283	Daga
+1284	?Dag
+1285	Marquesa
+1286	Daga presta
+1287	Daga ilusi
+1288	Silveram
+1289	Daga oxidada
+1290	Navaja ermit
+1291	Azoth
+1292	Daga quimera
+1293	Happy Seven
+1294	Carnwennan
+1295	Daga sangre
+1296	Ramshanok
+1297	Ka
+1298	Tach
+1299	?Kat

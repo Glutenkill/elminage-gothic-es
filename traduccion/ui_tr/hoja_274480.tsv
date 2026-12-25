@@ -1,0 +1,21 @@
+274480	17	0,1,2	Atacar
+274480	37	0,1,2	Hechizo
+274480	57	0,1,2	Habilidad
+274480	77	0,1,2	Objeto
+274480	97	0,1,2	Equipo
+274480	117	0,1,2	Defender
+274480	137	0,1,2	Huir
+274480	17	3,4,5	Emboscar
+B	274480	60	165	380	175	Aviso legal	c
+B	274480	120	189	330	196	Aviso legal	c
+274480	276	0,1,2	Examinar
+274480	296	0,1,2	Quitar trampa
+274480	316	0,1,2	Analizar mag.
+274480	336	0,1,2	Abrir mag.
+274480	356	0,1,2	Abrir
+274480	376	0,1,2	Marcharse
+274480	412	0,1,2	Comprar objetos
+274480	432	0,1,2	Vender objetos
+274480	452	0,1,2	Medicinas
+274480	472	0,1,2	Repartir oro
+274480	492	0,1,2	Juntar oro

@@ -1,0 +1,946 @@
+21	Restaurando...
+22	Datos nuevos
+23	Se crearán datos nuevos. ¿Seguro?
+24	Se sobrescribirán los datos. ¿Seguro?
+25	No hay espacio. Para guardar hacen falta %s más de espacio libre.
+26	Guardado completado.
+27	Proceso interrumpido.
+31	Cancelado al entrar en suspensión
+32	No hay Memory Stick insertado
+33	Se ha sacado el Memory Stick
+34	El Memory Stick está protegido
+35	Error de acceso al Memory Stick
+36	Los datos están dañados
+37	Sobre.
+38	Crear
+40	2º
+41	3º
+42	Mago
+43	Clér
+44	Alquimis
+45	Invoca
+46	Elige al personaje a curar.
+47	Elige quién paga la ofrenda.
+48	Curado.
+49	Elige al personaje a recoger.
+50	Recogiendo...
+51	Recogido.
+52	Elige un tema.
+53	Elige un cuadro.
+54	Elige una historia escrita.
+55	Elige una consulta.
+56	¡Consigues 3 de fama!
+57	Elige una pista.
+58	¿Quién paga?
+59	Pista comprada.
+60	Elige el objeto alquímico.
+61	Info alquímica comprada.
+62	Investigando...
+63	Investigando......
+64	Investigando.........
+65	Investigando............
+66	Investigando...............
+67	Investigando..................
+68	¿Quién soy?
+69	¿Qué atributo quieres subir?
+70	        FUE         INT         PIE
+71	        VIT         AGI         SUE
+72	¿A qué carácter cambias?
+73	        Bueno       Neutral     Malo
+74	%s se ha perdido
+75	%s es ceniza
+76	Aniquilados
+77	Brújula desactivada.
+78	Brújula fijada en %s.
+79	Objeto sin identificar.
+80	?
+81	R
+82	M
+83	Sí
+84	No
+85	-Almacén-
+86	Puño
+87	Grupo %3d
+88	Hecho
+89	Pendie
+90	Guardando...
+91	Guardado.
+92	Error al guardar
+93	Cargando datos...
+94	Error al cargar
+95	Borrando...
+96	No hay habilidades usables
+97	No hay sitio en el campo
+98	Sin cambiar clase no lo equipa
+99	Este objeto está equipado
+100	El arma principal no va en sub
+101	Se ha roto
+102	Partida %s
+103	Clase cambiada.
+104	Registro cambiado.
+105	%s Nivel %s Hechizo
+106	Elige una habilidad
+107	Dado
+108	El contador marca %03d
+109	Usado
+110	Descansas en la tienda
+153	Transp.: %s
+154	Sin azul
+155	Igual
+156	No hay imágenes que importar
+157	No hay datos de sonido
+158	 No hay Memory Stick insertado
+159	Error al buscar datos
+160	Se sobrescribirán los datos elegidos. ¿Seguro?
+161	Importando datos de sonido
+162	Nuevo
+163	Se restaurará la música original. ¿Seguro?
+164	Se borrarán los datos elegidos. ¿Seguro?
+165	¿Exportar sobrescribiendo?
+166	¿Exportar los datos elegidos?
+167	No hay datos que importar
+168	Restaurando la música original
+169	No hay carpeta PICTURE
+170	No hay carpeta MUSIC
+171	La resurrección falló.
+172	Resurrección fallida. Es ceniza.
+454	Icono monstruo
+455	Icono clase
+456	Doble %d
+457	Vida pasada
+458	No puede esperar.
+459	No hay nada a la venta
+460	Vlvr
+461	¿Instalar los datos?
+462	%s fue llevado al templo
+463	Walmit
+464	Escribiendo datos...
+465	Establo
+466	Económica
+467	Suite
+468	Suite real
+469	Tienda
+470	-Almacén-
+471	%s %s.
+472	Alquimia hecha
+473	Mejorado
+474	1 uso %6d GP
+475	Siguiente nivel
+476	Faltan %d de experiencia
+477	Ya no puede subir de nivel
+478	¡%s sube de nivel!
+479	Poder invocador
+480	Gana maestría suprema
+481	%s %s
+482	gana
+483	pierde
+484	Aprende hechizo nuevo
+485	HP sube %4d
+487	%s se durmió.
+488	¡Feliz cumpleaños!
+489	%s murió de viejo.
+490	(Edad: %d años)
+582	Empezar partida nueva
+665	Sí
+666	No
+667	Reint.
+668	Stop
+727	¿Has leído la exención de responsabilidad y la aceptas?
+728	Dungeon Load
+730	Sin pacto
+731	Trampa
+733	Cambió la información de mecanismos. Borra la partida guardada.
+757	Brújula: %s
+758	Gran suerte
+759	Suerte
+760	Algo
+761	Poco
+762	Giro
+763	Mala
+764	Fatal
+765	Atac
+766	Magi
+767	Espe
+768	Obje
+769	Equi
+770	Prot
+771	Huir
+772	Embo
+773	Examin
+774	Desarmar
+775	Portol
+776	Hiportol
+777	Abrir
+778	Marchar
+779	Prot
+780	Flot
+781	Bend
+782	Alc.∞
+783	[Arm]Suma daño
+784	[Def]Baja AC
+785	[Com]Recup.turno
+786	[Com]Resist.H-mago
+787	[Com]Resist.H-clér
+788	[Com]Resist.H-alquim
+789	[Arm]Efecto-sueño
+790	[Arm]Efecto-veneno
+791	[Arm]Efecto-paráli
+792	[Arm]Efecto-silenc
+793	[Arm]Efecto-confus
+794	[Arm]Efecto-hechizo
+795	[Arm]Efecto-petrif
+796	[Arm]Efecto-decapit
+797	[Def]Resist.sueño
+798	[Def]Resist.veneno
+799	[Def]Resist.parál.
+800	[Def]Resist.silenc
+801	[Def]Resist.confus
+802	[Def]Resist.hechiz
+803	[Def]Resist.petrif
+804	[Def]Resist.decap.
+805	[Def]Resist.drenaje
+806	[Com]Ataque fuego
+807	[Com]Ataque hielo
+808	[Com]Ataque rayo
+809	[Com]Ataque sagrado
+810	[Com]Ataque oscuro
+811	[Com]Defensa fuego
+812	[Com]Defensa hielo
+813	[Com]Defensa rayo
+814	[Com]Def. sagrada
+815	[Com]Def. oscura
+816	[Arm]Sin límite princ/sub
+817	[Arm]Sin límite alcance
+818	[Com]Sin maldición
+819	[Arm]x2 contra ser mágico
+820	[Arm]x2 contra no muerto
+821	[Arm]x2 contra espíritu
+822	[Arm]x2 contra insecto
+823	[Arm]x2 contra animal
+824	[Arm]x2 contra quimera
+825	[Arm]x2 contra espectro
+826	[Arm]x2 contra demonio
+827	[Arm]x2 contra dragón
+828	[Arm]x2 contra guerrero
+829	[Arm]x2 contra mago
+830	[Arm]x2 contra clérigo
+831	[Arm]x2 contra ladrón
+832	[Arm]x2 contra bestia
+833	[Arm]x2 contra gigante
+834	[Arm]x2 contra divino
+835	[Com]Más recup.estado
+836	[Com]Sin límite carácter
+837	[Com]Sin límite de sexo
+838	[Com]Sin límite de raza
+839	está envenenado
+840	pagó el precio
+841	no surte efecto
+842	no le afecta nada
+843	afecta poco
+844	apenas le afecta
+845	efecto x2
+846	efecto x3
+847	efecto x5
+848	efecto x10
+849	efecto x1.5
+850	efecto x1.5
+851	Ráfaga+
+852	Pers
+853	¡Ataque por sorpresa!
+854	Te atacan por sorpresa
+855	¡Ataque rápido!
+856	Te atacan rápidamente
+857	se ha dormido
+858	duerme
+859	está envenenado
+860	envenenó
+861	paraliza
+862	silenc.
+863	confuso
+864	hechizado
+865	hechizó
+866	petrifi
+867	¡decapitado!
+868	decapitó
+869	bajó de nivel
+870	Todos %s
+871	maldito
+872	maldijo
+873	ha muerto
+874	es ceniza
+875	tiene miedo
+876	lo vieron
+877	encontró
+878	no se encontró
+879	lo ha perdido
+880	El rey cambia el destino
+881	Drenaje anulado
+882	Le anularon el drenaje
+883	se curó
+884	Auxilios
+885	Fase de cura
+886	recupera HP
+887	Efecto Ermitaño
+888	Refuerzo falla
+889	¡Llaman refuerzos!
+890	Invocación fallida
+891	Llegan más monstruos
+892	Éxito=%d, Fallo=%d
+893	¡Huida lograda!
+894	La huida falló.
+895	Juicio a los aventureros
+896	Campana: muerte total en %d turnos
+897	Protege a %s
+898	A %s
+899	protege.
+900	intentó desarmar
+901	Sin objetivo
+902	desarmó
+903	fue desarmado
+904	falló
+905	No había nada que quitar
+906	logró
+907	logró %s
+908	no pudo hacer nada
+909	Cocina algo
+910	se clonó
+911	protegido
+912	Antigolond
+913	%s frustra la emboscada
+914	¡Emboscada lograda!
+915	%s frustra la emboscada
+916	Te emboscan
+917	Del.
+918	Det.
+919	%s anul=%d, fallo=%d
+920	Arma
+921	Arm.
+922	%s se rompe
+923	%s se oculta
+924	Intenta ocultarse
+925	oculto
+926	Lo perdiste de vista
+927	Barr
+928	Barrera reflejo
+929	Reflejo
+930	Barrera anulante
+931	Anulación
+932	Barrera mengua(%d%%)
+933	Barr.def.(%d%%)
+934	Interfiere magia
+935	Le interfieren
+936	¡La barrera cae!
+937	Barrera anulada
+938	Barrera intacta
+939	Sin ataque total
+940	No se puede repetir órdenes
+941	Cuadrado: ataque total. R: repetir órdenes. L: volver al modo normal.
+942	Atacan en el orden en que eliges las órdenes. L: volver al modo normal.
+943	Rebosa fuerza vital
+944	resistió
+945	resiste
+946	Usó %s
+947	, y se rompió
+948	No puedes abrir el mapa
+949	No puedes usar %s
+950	Faltan puntos de habilidad
+951	Del.rival
+952	Todos
+953	No puedes lanzarlo ahora
+954	No equipable
+955	Alient
+956	Sano
+957	Actual
+958	Nuevo
+959	Turno del grupo
+960	Turno de los monstruos
+961	Turno de %s
+962	Ordenar
+963	dormido
+964	silenciado
+965	hechizado
+966	confundido
+967	paralizado
+968	petrificado
+969	maldito
+971	Promoción
+972	No puedes usar hechizo explor.
+973	No puedes usar hechizo abrir
+974	Fallo
+975	Sin id
+976	Cofre abierto.
+977	Consigues "%s"
+978	"%s" va al almacén por la bolsa mágica
+979	Había un objeto pero no cabía
+981	Mapa mundo
+982	Libre
+983	Bien
+984	Mal
+985	El rito da poder
+986	Ataca enloquecido
+987	Tiembla de placer
+988	Brota oscuridad
+989	Ruge un dragón
+990	Sopla viento negro
+991	Ebrio de veneno
+992	Gracia oscur
+993	Daño x%s
+994	Barrera antidrenaje
+995	Barrera antidrenaje
+996	Barrera antialiento
+997	Barrera antialiento
+998	Le atraen: no se oculta
+999	Oculto: no puede atraer
+1000	No surte efecto
+1001	AC pasa a -20
+1002	Sube resist.mágica
+1003	Le sube resist.mágica
+1004	Le baja resist.mágica
+1005	Baja resist.mágica
+1006	Sube agilidad
+1007	Le sube agilidad
+1008	Le baja agilidad
+1009	Baja agilidad
+1010	Empieza la cuenta atrás
+1011	Armas de todos benditas
+1012	+ataques/turno
+1013	Le suben ataques
+1014	Alcance ilimitado
+1015	Alcance ilimitado
+1016	Atrae ataques
+1017	Le atraen ataques
+1018	Le suben 7 la AC
+1019	Sube 7 la AC
+1020	A todos les suben 4 la AC
+1021	Sube 4 la AC a todos
+1022	Baja 3 la AC a todos
+1023	Baja 2 la AC a todos
+1024	¡Contraataca!
+1025	¡Le contraatacan!
+1026	Éxito=%d, Fallo=%d
+1027	Gracia sombra
+1028	Aguanta firme
+1029	Falla
+1030	Disipar
+1031	Quita maldición
+1032	Le quitan maldición
+1033	Sin efecto
+1034	Anulado
+1035	Le anulan
+1036	Refleja
+1037	Le reflejan
+1038	Absorbido
+1039	Absorbe
+1040	Éxito=%d, Resist=%d
+1041	Lanza una maldición
+1042	resistiendo
+1043	Arde de venganza
+1044	Libera un poder
+1045	Baja %d niveles
+1046	Lo remató
+1047	Lo han rematado
+1048	golpes!
+1049	de daño
+1050	¡Golpe!
+1051	Anula la cura
+1052	Le anulan la cura
+1053	Impide cura natural
+1054	Le impiden curarse
+1055	Placaje (%d%%)
+1056	se regenera
+1057	¡Vaya! ¡%s!
+1058	¡Aparece un mimeto!
+1059	Recibe daño
+1060	%s pierde 1 de MP
+1061	%s queda con 9 HP
+1062	%s envejece %s años
+1063	%s ha muerto
+1064	%s rejuvenece 1 año
+1065	%s esquiva
+1066	Intenta robar
+1067	Robó un objeto
+1068	Le roban un objeto
+1069	Bolsa mág.
+1070	No cabe: se lo dio
+1071	No hay nada que robar
+1072	No puede llevar más
+1073	Intenta imitar
+1074	Lo imitó
+1075	Anima al grupo
+1076	Ansia destruir
+1077	Augurio
+1078	Da su propia vida
+1079	No hay 2 milagros
+1080	Abate al sumiso
+1081	Grita fuerte
+1082	Alza la muralla
+1083	Suena canto cura
+1084	Suena canto esper
+1085	Suena canto ruina
+1086	Suena canto guard
+1087	Lo patea
+1088	Lo alza
+1089	Golpea
+1090	Le patean
+1091	Le alzan
+1092	Le golpean
+1093	Crítico=%d, Fallo=%d
+1094	Golpea y lo aturde
+1095	Le golpean, aturdido
+1096	roto
+1098	0, Loco
+1099	El grupo se duerme
+1100	Los monstruos duermen
+1101	I, Mago
+1102	Sube poder mágico grupo
+1103	Sube poder mágico rival
+1104	II, Papisa
+1105	El grupo se envenena
+1106	Monstruos envenenados
+1107	III, Emp
+1108	Nadie ataca físico
+1109	IV, Emp.
+1110	El grupo se silencia
+1111	Monstruos silenciados
+1112	V, Papa
+1113	Nadie hace especiales
+1114	VI, Amor
+1115	El grupo es hechizado
+1116	Monstruos hechizados
+1117	VII,Carro
+1118	Sube evasión del grupo
+1119	Sube evasión monstruos
+1120	VIII,Just
+1121	Bendición a los buenos
+1122	IX,Ermit.
+1123	Prohibido luchar pasivo
+1124	X, Fortuna
+1125	Orden de turno alterado
+1126	XI,Fuerza
+1127	Sube ataque del grupo
+1128	Sube ataque monstruos
+1129	XII, El colgado
+1130	Baja la suerte
+1131	XIII,Muert
+1132	Llevado al más allá
+1133	XIV,Templ.
+1134	Bendición a neutrales
+1135	XV,Diablo
+1136	Bendición a los malos
+1137	XVI,Torr
+1138	El grupo se confunde
+1139	Monstruos confundidos
+1140	XVII,Est
+1141	Sube puntería grupo
+1142	Sube puntería monstruos
+1143	XVIII,Lu
+1144	El grupo huyó
+1145	Los monstruos huyeron
+1146	XIX, Sol
+1147	El grupo se curó
+1148	Monstruos curados
+1149	XX, Juicio
+1150	Espera el juicio
+1151	XXI, Mundo
+1152	Todos pierden defensas
+1153	Éxito=%d, Valor=%d
+1154	Saca una carta
+1155	Falla carta
+1156	Saca carta
+1157	La Muerte señala
+1158	Nivel rival=%d
+1159	Le devuelven la muerte
+1160	Prepara réplica
+1161	El rival prepara réplica
+1162	%s saca un augurio
+1163	Saca un augurio
+1164	¡Un cofre!
+1165	¡Halla un tesoro!
+1166	Absorbe maná
+1167	Anula resistencia
+1168	Éxito=%d, Resist=%d
+1169	PactoEsp
+1170	Lo traga la grieta
+1171	Se curan los estados
+1172	Atributos restaurados
+1173	Llueve un milagro
+1174	Retirada
+1175	Aparece un reflejo
+1176	Objeto reparado
+1178	Resiste la atracción
+1179	Formación cambiada
+1180	HP a la mitad
+1181	Deseo cumplido
+1182	Devuelto a su mundo
+1183	Intenta pactar
+1184	No puede pactar
+1185	Fallo
+1186	Pactado
+1187	Monstruo aparece
+1188	No has pactado
+1189	No hay cadáveres
+1190	El Tarot Emperatriz impide atacar físico.
+1191	No hay armas para atacar
+1192	En esta planta no hay hechizos.
+1193	Sin hechizos
+1194	Silenciado: sin hechizos
+1195	El Tarot Papa impide acciones especiales.
+1197	No hay objetos.
+1198	En este combate no se puede huir.
+1199	No puedes disipar
+1200	Rival perdido
+1201	No en este combate
+1202	No puedes robar
+1203	No puedes desarmar
+1204	Su raza no puede usar aliento.
+1205	Sin aliento
+1206	Elige una orden. Cuadrado: ataque total. R: repetir orden. L: modo normal.
+1207	Elige una orden. Cuadrado: ataque total. R: repetir orden. L: orden turno.
+1208	Elige a quién atacar
+1209	Elige tipo de hechizo
+1210	Elige el objetivo
+1211	Elige una habilidad
+1213	Elige qué equipo cambiar
+1214	Elige a quién proteger
+1216	Elige a quién robar
+1217	Elige a quién desarmar
+1218	Elige una carta de tarot
+1219	Objetivo del aliento
+1220	Objetivo del rápido
+1222	Objetivo del drenaje
+1223	Objetivo de maldición
+1224	Objetivo del lanzamiento
+1225	Elige a quién imitar
+1226	Objetivo de onda ki
+1227	Objetivo de la burla
+1228	Objetivo del objeto
+1229	Elige un equipo
+1230	Elige una orden
+1231	¿Quién mira la trampa?
+1232	¿Quién lanza %s?
+1233	¿Quién la desarma?
+1234	¿Quién abre el cofre?
+1235	Elige la trampa
+1236	No puede invocar
+1237	No hay invocación
+1238	El objetivo está oculto
+1239	No hay objetivo
+1240	Equipo quitado
+1241	No puedes quitarlo
+1242	¡Maldito!
+1243	No en este combate
+1244	Det.riv
+1245	Del.grup
+1246	Det.grup
+1247	Todos los bandos
+1248	Grupo
+1249	Grupo D/D
+1250	No usable
+1252	Sí
+1253	No
+1254	Te fuiste
+1256	%s no pudo desarmarla
+1257	No había trampa
+1258	Parece que no hay trampa
+1259	No se identificó.
+1260	Alquim
+1261	Reino Ishmag
+1262	Aldea Igdra
+1263	Cuev
+1264	Gruta
+1265	Árbl
+1266	Gale
+1267	Hiel
+1268	Cueva vi
+1269	Sótano i
+1270	Ruinas a
+1271	Cueva lz
+1272	Mans
+1273	Tumba rl
+1274	Volc
+1275	Templo s
+1276	En titán
+1277	Alambre
+1278	Grupo
+1279	Monstruos
+1280	Maná infin
+1281	Cura drenaje de nivel
+1282	Salud/cura
+1283	Rival sin resist.mág.
+1284	Grupo inmune a hechizo
+1285	Sube evasión grupo
+1286	Teleport rival
+1287	Normal
+1288	Torneo
+1289	Duelo m.
+1290	Mimeto
+1291	Doble
+1292	Fendel
+1293	INTE
+1294	PIEDAD
+1295	VITAL.
+1296	AGILI.
+1297	SUERTE
+1298	FUER
+1299	PIED
+1300	VITA
+1301	AGIL
+1302	SUER
+1303	Sagr
+1304	Oscu
+1305	Baja
+1306	Media
+1307	Alta
+1308	Seguro
+1309	Sueñ
+1310	Vene
+1311	Pará
+1312	Sile
+1313	Conf
+1314	Hech
+1315	Petr
+1316	Mald
+1317	Muer
+1318	Ceni
+1319	Mied
+1320	Sano
+1321	Dormido
+1322	Veneno
+1323	Pará
+1324	Silencio
+1325	Confuso
+1326	Hechizo
+1327	Petrif
+1328	Maldit
+1329	Muerto
+1330	Ceniza
+1331	Miedo
+1332	Piedras
+1333	Agui
+1334	Drenaje mágico
+1335	Gas ve
+1336	Bomb
+1337	Espectros
+1338	Maldic.cobra
+1339	Ojo demon.
+1340	Explota hechizos
+1341	Explosión clérigos
+1342	Cofrec
+1343	Contragolpe
+1344	Beso diosa
+1345	Teleportador
+1346	Decapi
+1347	Drenar nivel
+1348	Ocult.
+1349	Robo
+1350	Desarmar
+1351	Tarot
+1352	Rápi
+1353	Coci
+1354	Mald
+1355	Vengan
+1356	Imitar
+1357	Rito gue
+1358	Ki
+1359	Grito
+1360	CantCura
+1361	CantRuin
+1362	CantGuar
+1363	CantEspe
+1364	Sacrificio
+1365	Muralla
+1366	Anti-I
+1367	Clon
+1368	PactAlma
+1369	Tasa
+1370	 Ayud
+1371	 Obje
+1372	 Equi
+1373	 Prot
+1374	 Huir
+1375	 Pers
+1376	 Ráfaga+
+1377	Cofre
+1378	Ver tr
+1379	Desarm
+1380	Tipo trampa
+1381	Mutar
+1382	Al ejecutar
+1383	Princ.
+1384	Sub
+1385	Acceso1
+1386	Acceso2
+1387	Acceso
+1388	2man
+1389	Todo
+1390	Talis
+1391	Cura
+1392	Panacea
+1393	Despertar
+1394	Antídoto
+1395	Antiparál.
+1396	Caram.rocío
+1397	Hierb.calm
+1398	Cristal amor
+1399	Despet
+1400	Aspiri
+1401	Loco
+1402	Papisa
+1403	Empe
+1404	Empr
+1405	Papa
+1406	Amor
+1407	Carr
+1408	Just
+1409	Ermi
+1410	Fortuna
+1411	El colgado
+1412	Muer
+1413	Temp
+1414	Diab
+1415	Sol
+1416	Juic
+1417	Mund
+1418	(Reservado)
+1419	Neut
+1420	Guer
+1421	Ladr
+1422	Herbol
+1423	Obis
+1424	Caza
+1425	Glad
+1426	Juglar
+1427	Valq
+1428	Señr
+1429	Ninj
+1430	Vida
+1431	Camb
+1432	Oscu
+1433	Espa
+1434	Ser
+1435	Boda
+1436	Somb
+1437	Aliento f.
+1438	Aliento h.
+1439	Aliento r.
+1440	Aliento sagr
+1441	Aliento oscu
+1442	Aliento sueñ
+1443	Aliento vene
+1444	Aliento pará
+1445	Aliento sile
+1446	Aliento conf
+1447	Aliento hech
+1448	Hech
+1449	Aliento p.
+1450	Aliento m.
+1451	Inmune
+1452	Mitad
+1453	Ataca con poder normal
+1454	Poder normal x2
+1455	Poder normal x3
+1456	Poder normal x5
+1457	Poder normal x10
+1458	Huma
+1459	Elfo
+1460	Enano
+1461	Gnomo
+1462	Hobbit
+1463	Hada
+1464	Hombrebestia
+1465	Dragonante
+1466	Títere
+1467	Ogro
+1468	Goblin
+1469	Ser mág.
+1470	Muer
+1471	Espí
+1472	Inse
+1473	Anim
+1474	Quim
+1475	Best
+1476	Giga
+1477	Divi
+1478	?Trastos
+1479	?Esp
+1480	?Daga
+1481	?Kat
+1482	?Lan
+1483	?Hac
+1484	?Marti
+1485	?Maza
+1486	?Garro
+1487	?Arc
+1488	?Lát
+1489	?Bas
+1490	?Arma
+1491	?Lib
+1492	?Esc
+1493	?Yel
+1494	?Gorro
+1495	?Arm
+1496	?Coraza
+1497	?Malla
+1498	?Cuero
+1499	?Túnica
+1500	?Guant
+1501	?Bot
+1502	?Manto
+1503	?Cinto
+1504	?Amulet
+1505	?Anill
+1506	?Anj
+1507	?Med
+1508	?Perg.
+1509	?Instr
+1510	?Carta de tarot
+1511	?Místico
+1512	?Mater
+1513	?Otros
+1514	?Material
+1515	?Material
+1516	?Hoz
+1517	Guan
+1518	Botas
+1519	Daga
+1520	Mart
+1521	Maza
+1522	Garr
+1523	Arma
+1524	Gorr
+1525	Pecho
+1526	Malla
+1527	Cuer
+1528	Túnica
+1529	Manto
+1530	Cinto
+1531	Amulet
+1532	Anil
+1533	Anj
+1534	Perg
+1535	Inst
+1536	Carta de tarot
+1537	Material
+1538	Otros
+1539	Obj.alquimia
+1540	Místico
+1541	Valios
+1542	Senda luz
+1543	Alta
+1544	Sol
+1545	Nubl
+1546	Desp
+1547	Cubi
+1548	Lluv
+1549	Sobre Hizbert
+1550	Sobre dios
+1551	Siervos oscuros
+1552	Sobre la tierra
+1553	Mundo de los dios
+1554	Puerta fondo
+1555	Humanos-elfos
+1556	Vida
+1557	Ataca con aliento
+1580	Sin mensaje
+1581	Elige un objeto
+1582	Fuera

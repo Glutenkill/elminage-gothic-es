@@ -1,0 +1,60 @@
+2b4c80	16	0,1,2	Cargar caras
+2b4c80	36	0,1,2	Cargar estilos
+2b4c80	56	0,1,2	Cargar sonidos
+2b4c80	76	0,1,2	Cargar mazmorras
+2b4c80	96	0,1,2	Instalar datos
+2b4c80	116	0,1,2	Libro del legado
+B	2b4c80	3	180	36	189	Principal	c
+B	2b4c80	43	180	76	189	Intro	c
+B	2b4c80	83	180	116	189	Reino	c
+B	2b4c80	123	180	156	189	Aldea	c
+B	2b4c80	163	180	196	189	Mapa	c
+B	2b4c80	203	180	236	189	Cueva 1	c
+B	2b4c80	243	180	276	189	Cueva 1	c
+B	2b4c80	283	180	316	189	Cueva 1	c
+B	2b4c80	3	196	36	205	Casona	c
+B	2b4c80	43	196	76	205	Sótano	c
+B	2b4c80	83	196	116	205	Sótano	c
+B	2b4c80	123	196	156	205	Templo	c
+B	2b4c80	163	196	196	205	Templo	c
+B	2b4c80	203	196	236	205	Cueva 2	c
+B	2b4c80	243	196	276	205	Cueva 2	c
+B	2b4c80	283	196	316	205	Cueva 2	c
+B	2b4c80	3	212	36	221	Árbol	c
+B	2b4c80	43	212	76	221	Árbol	c
+B	2b4c80	83	212	116	221	Árbol	c
+B	2b4c80	123	212	156	221	Ruinas	c
+B	2b4c80	163	212	196	221	Ruinas	c
+B	2b4c80	203	212	236	221	Ruinas	c
+B	2b4c80	243	212	276	221	Volcán	c
+B	2b4c80	283	212	316	221	Volcán	c
+B	2b4c80	3	228	36	237	Volcán	c
+B	2b4c80	43	228	76	237	Coloso	c
+B	2b4c80	83	228	116	237	Coloso	c
+B	2b4c80	123	228	156	237	Coloso	c
+B	2b4c80	163	228	196	237	Torre	c
+B	2b4c80	203	228	236	237	Torre	c
+B	2b4c80	243	228	276	237	Torre	c
+B	2b4c80	283	228	316	237	Torre	c
+B	2b4c80	3	244	36	253	Torre	c
+B	2b4c80	163	244	196	253	Lago	c
+B	2b4c80	203	244	236	253	Cueva 3	c
+B	2b4c80	243	244	276	253	Cueva 3	c
+B	2b4c80	283	244	316	253	Cueva 3	c
+B	2b4c80	3	260	36	269	Cárcel	c
+B	2b4c80	43	260	76	269	Comb. 1	c
+B	2b4c80	83	260	116	269	Comb. 2	c
+B	2b4c80	123	260	156	269	Comb. 3	c
+B	2b4c80	163	260	196	269	Comb. 4	c
+B	2b4c80	203	260	236	269	Comb. 5	c
+B	2b4c80	243	260	276	269	Comb. 6	c
+B	2b4c80	283	260	316	269	Comb. 7	c
+B	2b4c80	122	156	164	164	Mostrar	c
+B	2b4c80	170	156	213	164	Semitr.	c
+B	2b4c80	218	156	260	164	Ocultar	c
+B	2b4c80	122	167	164	175	Mostrar	c
+B	2b4c80	170	167	213	175	Semitr.	c
+B	2b4c80	218	167	260	175	Ocultar	c
+B	2b4c80	3	276	36	285	Comb. 8	c
+B	2b4c80	43	276	76	285	Cofre	c
+B	2b4c80	123	276	156	285	Comb. 9	c

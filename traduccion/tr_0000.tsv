@@ -1,0 +1,80 @@
+0	Unos hombres armados vienen hacia aquí.
+1	Los hombres huyeron corriendo.
+2	Hombre con espada
+3	"¡Eh! ¡Apártate de ahí!{NL} ¡Nos largamos de aquí!"
+4	Hombre con cuchillo
+5	"¡Estoy harto de esta cueva!{NL} ¡No hay vida que aguante esto!"
+6	Hombre con arco
+7	"¡Mejor no sigas adelante!"
+8	Algo se retuerce tras una roca...{P}De la masa sale un débil grito.
+9	La masa eran monstruos deformes.{P}¡Los monstruos atacan!
+10	Al desaparecer los monstruos, un hombre{NL}cae de dentro de la masa.{P}{1B04}El hombre que estaba atrapado{NL}parece haber perdido el juicio.
+11	Hombre
+12	"Uuh...{P} ¡Aaah... basta!{P} Basta, por favor..."
+13	El hombre teme visiones de monstruos.
+14	"No... por favor...{P} socorro...{P} uuh... ¡aaah!"
+15	Le das un tónico al hombre ido.
+16	Al rato, el hombre se calmó.
+17	"Gracias por salvarme.{P} Vine buscando la recompensa,{NL} pero creo que me vuelvo..."{P}{1B04}"Toma esto, como agradecimiento..."
+18	Forma un grupo en la taberna.
+19	Soldado
+20	"El rey me envía a socorrer a los{NL} aventureros heridos."
+21	"El rey me envía a socorrer a los{NL} aventureros heridos."{P}{1B04}"¿Cómo? ¿Hay un aventurero que ha{NL} perdido el juicio?{P} Entonces dale este tónico."
+22	"Esto está lleno de monstruos;{NL} date prisa, antes de que sea tarde."
+23	"Vaya, me alegro de que el tónico{NL} sirviera.{P} Ten mucho cuidado tú también."
+24	"Maldita sea... me he perdido...{P} Fue un error ahorrar y no comprar{NL} el mapa mágico en la tienda..."
+25	Guerrero
+26	"¡Eh, tú! Si sabes de ladrón,{NL} ¡desarma bien las trampas!"
+27	Cazador
+28	"¡No me pidas imposibles! ¡No es lo mío!{P} ¡Si te quejas, contrata a un ladrón!"
+29	"En esta cueva veo a menudo aventureros{NL} enviados por el edicto del rey..."{P}{1B04}"Y hay sinvergüenzas que los asaltan{NL} para sacar tajada.{P} Vosotros también, andaos con ojo."
+30	"Si quieres reforzar tus hechizos,{NL} equipa el sello de su elemento."{P}{1B04}"Para hechizos de fuego, el sello de fuego.{P} El de luz mejora también la curación."{P}{1B04}"Con un sello equipado también se{NL} debilitan los ataques de ese elemento."{P}{1B04}"Pero dicen que si llevas dos del mismo{NL} elemento, solo funciona uno.{P} Cuidado con eso."
+31	Sacerdote
+32	"Vinimos solo entre conocidos, con{NL} prisas, y el grupo está desequilibrado.{NL} Lo estamos pasando mal..."
+33	Mago
+34	"Debimos registrarnos en el gremio{NL} de la taberna y buscar compañeros..."
+35	Bruja
+36	"¡Ya te lo dije yo!{P} 'Los barreremos con nuestra magia'...{P} Qué desastre..."
+37	Hay un muchacho delante de ti.
+38	Chico
+39	"Vosotros también...{NL} mejor no sigáis adelante..."
+40	Dicho esto, el chico se marchó.
+41	Hay huesos de animales y palos de{NL}madera afilados en el suelo.{P}{1B04}Mirando bien, también hay libros{NL}destrozados por el suelo.{P}{1B04}Hay claras señales de presencia humana;{NL}algo no encaja.
+42	Hay huesos de animales y palos de{NL}madera afilados en el suelo.{P}{1B04}Mirando bien, también hay libros{NL}destrozados por el suelo.{P}{1B04}Hay claras señales de presencia humana;{NL}algo no encaja.{P}{1B04}Entonces notas una presencia detrás.
+43	Viste una silueta del tamaño de un niño,{NL}pero se desvaneció en la oscuridad.
+44	Hay huesos de animales y palos de{NL}madera afilados en el suelo.{P}{1B04}Mirando bien, también hay libros{NL}destrozados por el suelo.{P}{1B04}¿Vivirá aquí el niño al que diste{NL}el guardapelo de plata?{P}{1B04}Entonces notas una presencia detrás.
+45	Detrás está el niño del guardapelo.
+46	Niño
+47	"Oye... yo... tam...{NL} bién... lle... vad... me..."
+48	"Gra... ci... as..."
+49	Niño misterioso se une al grupo.
+50	Hay huesos de animales y palos de{NL}madera afilados en el suelo.{P}{1B04}Mirando bien, también hay libros{NL}destrozados por el suelo.
+51	"Me envía el reino.{P} Más allá no se ha explorado aún.{P} ¿Tenéis un mapa mágico?"
+52	"¿Eh? ¿Que qué hago?{P} Extraigo mineral."{P}{1B04}"En este terreno a veces hay buen mineral.{P} Lo saco así, con el pico."{P}{1B04}"¿No has encontrado mucho?{P} Normal, el mineral cuesta distinguirlo.{P} Si tuvieras Erudición..."
+53	"En la tienda vendían una espada{NL} llamada Flamberge, solo una.{P} Yo no podía ni soñar con pagarla."{P}{1B04}"¡Ganaré dinero aquí y algún día la compraré!{P} ¡Si tardo, otro se la llevará!"
+54	"Me ha parecido ver por aquí un niño{NL} de piel morada...{P} Serán imaginaciones mías..."{P}{1B04}"Piel morada... dicen que en países{NL} lejanos hay mestizos de monstruo{NL} y humano así..."{P}{1B04}"Aunque así fuera, aquí no habría niños.{P} Seguro que lo vi mal.{P} En este país no hay mestizos de monstruo."
+55	"Los herbolarios apoyamos al grupo con{NL} pociones, antídotos y demás."{P}{1B04}"Pero comprarlos en la tienda sale caro.{P} Y lo que venden es limitado."{P}{1B04}"Entonces conviene mezclar ingredientes{NL} como la hierba solar o la del laberinto{NL} que encuentres en cuevas."{P}{1B04}"Veamos..."
+56	"Hay muchos más ingredientes...{P} Probar tú mismo combinaciones es{NL} parte del trabajo del herbolario."{P}{1B04}"Las pociones valiosas piden técnica.{P} Si intentas hacerlas siendo novato,{NL} malgastarás material. Cuidado."
+57	Vomit
+58	"Me llamo Vomit.{P} Es la primera vez que entro en una cueva,{NL} y este sitio me da un ardor raro..."{P}{1B04}"...Buaj."
+59	Un hombre está acurrucado en un rincón.
+60	"...ta... tapad... el agujero...{P} si no... lo tapáis...{P} los mons... truos..."
+61	Dicho esto, el hombre se desplomó.
+62	Ahí yace el cuerpo del hombre.
+63	Ante ti se abre una gran grieta.
+64	Dentro de la grieta todo estaba negro,{NL}pero olía a podrido y se oía un gruñido{NL}siniestro desde lo más hondo.
+65	El gruñido creció de golpe y de la{NL}grieta surgió un monstruo terrible.
+66	Parece que esta grieta es la causa{NL}de que la cueva rebose de monstruos.{P}{1B04}Convendría volver e informar al reino.
+67	De la grieta sale un gruñido siniestro.
+68	En el suelo hay un guardapelo de{NL}plata destrozado.{P}{1B04}Al abrirlo, aunque borroso, hay un{NL}retrato de una mujer y un bebé.{P}{1B04}Quizá por lo viejo, la piel del bebé{NL}no parecía la de un humano.
+69	"Como decía el edicto, en esta cueva hay{NL} una cantidad de monstruos increíble.{P} Cuanto más bajas, peor se pone."{P}{1B04}"Notas a alguien detrás, te das la vuelta{NL} y es un monstruo desconocido."{P}{1B04}"Mi instinto no deja de decirme:{P} huye... huye...{P} Aguanto, pero estoy al límite."
+70	"A veces sale un monstruo sin hostilidad{NL} y toca decidir si luchar o no..."{P}{1B04}"Y esa decisión, curiosamente, parece{NL} cambiar algo dentro de uno."{P}{1B04}"Con los que no estuvieron de acuerdo{NL} seguí discutiendo después, y acabé{NL} sin ganas de viajar con ellos..."
+71	"Desde que llegamos a este nivel, hay{NL} más aventureros que huyen pálidos..."{P}{1B04}"Yo también quiero seguir, pero...{P} cuando recuerdo sus caras al salir{NL} corriendo... no me atrevo."{P}{1B04}"¿Qué demonios habrá ahí abajo...?"
+72	Hay huesos humanos en el suelo.{P}Aún frescos, quedan restos de carne...
+73	Hay manchas de sangre por la zona...
+74	¡Te topas con un monstruo atroz!
+75	Huiste del monstruo atroz.
+76	Repeliste al monstruo atroz.
+77	De pronto, el cuerpo se nota ligero.
+78	La silueta se gira hacia la voz.
+79	Anciano

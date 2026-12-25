@@ -1,0 +1,118 @@
+80	"¡Qué pasa! ¡Ya no tengo nada{NL} que daros!"{P}{1B04}"...Hm, no parecéis ladrones.{NL} ...¿Qué queréis entonces?"{P}{1B04}"...¿Qué? ¿Entrar en la galería?{NL} ...¡No digáis tonterías!{P} En esa mina... ¿qué? ¿Orden del rey?..."{P}{1B04}"Entonces os lo contaré...{P} Pero antes, tengo hambre."{P}{1B04}"Las hadas del gran árbol de al lado{NL} tienen algo muy rico...{P} ¿Me lo traeríais?"{P}{1B04}"...Luego hablamos."
+81	"¿Y bien?... ¿Y la comida?{P} Luego hablamos."
+82	"¡Oh! ¡Me lo habéis traído!"
+83	Le das la comida.{P}El anciano la devora con gusto.
+84	"Bien, os lo contaré, como prometí.{P} Hace tiempo yo vivía en la mina.{P} Hace muchísimo..."{P}{1B04}"Un día un muchacho trajo a unos{NL} aldeanos al interior de la galería."{P}{1B04}"Y al fondo, junto a una hoguera,{NL} empezaron un ritual muy extraño.{P} Yo me escondí, muerto de miedo."{P}{1B04}"Días después volvieron el chico y los{NL} aldeanos, pero tras ellos venía el{NL} sacerdote, como escondiéndose."{P}{1B04}"El sacerdote me vio y me dijo{NL} que saliera de la galería."{P}{1B04}"Fui hacia la entrada como me dijo, pero{NL} al rato oí gritos terribles{NL} desde el fondo."{P}{1B04}"Salí corriendo de la mina, asustado.{P} Pero quería saber qué pasaba,{NL} así que me quedé dando vueltas..."{P}{1B04}"Y entonces...{P} entre rugidos espantosos, el sacerdote{NL} salió con un rostro aterrador."{P}{1B04}"Me pidió que cerrara la puerta{NL} de la entrada con llave,{NL} y volvió a entrar."{P}{1B04}"Hice lo que me dijo y cerré la puerta...{P} Justo después, retumbó un rugido de bestia{NL} y el sacerdote fue arrastrado a la oscuridad."{P}{1B04}"No recuerdo cómo escapé, pero{NL} acabé metido en esta gruta."{P}{1B04}"Aquí también rondan monstruos,{NL} y al final ya no pude salir...{NL} Y aquí me tenéis."
+85	El anciano hizo una pausa.
+86	"Si aun así queréis entrar en la mina,{NL} os daré la llave. Allá vosotros."
+87	"¿Qué pasa?... Ya no tenéis nada que{NL} hacer conmigo.{P} Dejadme en paz."
+88	Hay una losa de piedra.{P}Tiene algo escrito, pero está{NL}cubierta de musgo y no se lee.
+89	Hay una losa de piedra.{P}Tiene algo escrito, pero está{NL}cubierta de musgo y no se lee.{P}{1B04}Echas agua del lago subterráneo.{P}Curiosamente, el musgo se va{NL}por completo.{P}{1B04}Parece que la llave está escondida{NL}bajo alguna estatua...
+90	Hay una losa de piedra.{P}Parece que la llave está escondida{NL}bajo alguna estatua...
+91	Hay una losa de piedra.
+92	"Qué gruta tan magnífica...{P} Toda la cueva parece de caliza."{P}{1B04}"Aquí la caliza se erosiona tan rápido{NL} que puertas que se usaban hace poco{NL} quedan tapadas y no se ven."{P}{1B04}"En ese caso, ilumina con magia de luz{NL} y si ves una pared fina sospechosa...{P} dale una buena patada."
+93	"Estando en esta gruta...{P} las gotas caen de las estalactitas{NL} con un plic... plic..."{P}{1B04}"¿No te sobresaltas cada vez{NL} que suena de golpe...?{P} ...¿No? Vaya..."
+94	Hay una estatua de mármol de un joven.{P}En la placa de latón del pedestal{NL}pone "Abi".
+95	Al tocarla con cuidado,{NL}¡la estatua se mueve!
+96	La estatua volvió a su sitio.
+97	Junto a un cofre hay un tipo sospechoso.
+98	"Tú. Llegas en buen momento."{P}{1B04}"Este cofre no se abre sin cierta llave."{P}{1B04}"Me costó encontrarlo,{NL} pero ya estoy agotado."{P}{1B04}"Aun así, me fastidia no ver el tesoro.{P} Te dejo lo que haya dentro,{NL} pero enséñame qué es."{P}{1B04}"Así que ya sabes.{P} ¿Me buscas la llave de este cofre?{P} ...Cuento contigo."
+99	"¿Me buscas la llave de este cofre?{P} ...Cuento contigo."
+100	"Oh. Has conseguido la llave."{P}{1B04}"Bien hecho...{P} Pues venga, dámela."{P}{1B04}"¿Eh? ¿Que me prometí darte el tesoro?{P} Venga ya... ¡soy un ladrón!"
+102	"Cof... me la habéis hecho...{P} malditos..."
+103	Abres el cofre con la llave.
+104	Ahí yace el ladrón.
+105	Hay un pequeño espíritu monstruoso.{P}A su lado hay joyas deslumbrantes.{P}{1B04}Al verte, el monstruo huyó{NL}rápidamente por un agujero.
+106	Al mirar por el agujero, parece{NL}que conecta con una cueva al fondo.
+107	"El agua de este lago...{P} qué... rica está..."{P}{1B04}"En el reino solo hay agua turbia...{P} Comparada con eso, es una maravilla.{P} Ojalá la probaran los niños..."
+109	"¿Que si he invocado este limo?{P} Bueno, hasta hace poco sí,{NL} pero ahora es mi querido compañero."{P}{1B04}"¿Conoces el pacto de almas?{P} Hace renacer al monstruo invocado{NL} para que se una al grupo."{P}{1B04}"Parecen fuertes, y pueden equipar{NL} cosas que nosotros no podemos...{P} Ahora son mis compañeros."{P}{1B04}"Pero en el reino, por ir con monstruos,{NL} hay quien me mira mal..."{P}{1B04}"Es verdad que la gente aún{NL} no los acepta del todo...{P} Hay quien perdió familia por ellos..."
+110	La estalactita parece una persona.{P}Al mirar bien, asoman huesos.{P}{1B04}¿Habrá quedado atrapado en la{NL}caliza al morir...?
+111	De la estalactita asoma algo{NL}parecido a una empuñadura.{P}No hay forma de sacarlo.
+112	Con un pico se podría picar{NL}la estalactita y sacarlo.
+113	"Con un laberinto tan retorcido,{NL} hasta andando me mareo..."{P}{1B04}"...Buaj."
+114	Hay una almeja del tamaño de una persona.{P}Cerca flotan trozos de carne{NL}irreconocibles, desgarrados.
+115	La almeja abre su enorme boca.{P}¡De dentro salta un monstruo!
+116	Hay algo en el suelo.{P}Seguramente un juguete de niño.{P}Es un peluche, pero no tiene cabeza.
+117	Aquí está la estatua siniestra{NL}que mencionaba la losa.{P}{1B04}Bajo ella había una caja enterrada.{P}Dentro hay una llave muy adornada.
+118	Hay una estatua siniestra.
+119	El agua aquí está muy clara.{P}Recoges agua del lago subterráneo.
+120	El agua aquí está muy clara.
+121	Hay un espíritu con un tesoro.
+122	¡Acorralas al del tesoro!
+123	Huyó dejando el tesoro.
+124	El monstruo del tesoro te vio y{NL}escapó por un agujero...
+125	Hay un hada herida en el suelo.
+126	Le haces una cura rápida.
+127	Hada
+128	"Gracias... pero de ahora en adelante,{NL} si veis a otros de los nuestros,{NL} no les habléis con tanta confianza."{P}{1B04}"Las vidas que brotaron solas ya no son de los nuestros.{P} Solo son... monstruos."{P}{1B04}"¿Qué? ¿Buscáis algo rico de los que tenemos?{P} Entonces os doy esto.{NL} Es un manjar de este gran árbol."
+129	"Las vidas que brotaron solas ya no son de los nuestros.{P} Si les habláis así, lo lamentaréis..."
+130	Hay un hombre bajo de ojos hundidos.{P}Camina de un lado a otro, buscando algo.
+131	"Aventureros... oíd, os propongo algo.{P} Soy boticario y busco la savia de un{NL} árbol especial para curar una epidemia."{P}{1B04}"Algunos de estos árboles sueltan savia brillante.{P} Si me la traéis, os daré algo bueno."{P}{1B04}"Las hierbas me las sé, pero la savia...{P} Cortando este árbol por cualquier{NL} parte no sale savia brillante."{P}{1B04}"Para estas cosas quizá vosotros,{NL} los aventureros, tengáis mejor olfato.{P} Cuento con vosotros."
+132	"Busco la savia brillante que{NL} dicen que da este gran árbol.{P} Cuento con vosotros."
+133	Das la savia al boticario.
+134	"Oh, ¡de verdad la habéis traído!{P} Cada uno a lo suyo.{P} Tomad, en agradecimiento."
+135	"Por más medicina que envío, no basta.{P} Gano dinero, pero la plaga no para..."
+136	"¿Mm...?{P} ¿Buscáis la flor de Igan...?"{P}{1B04}"¿Para qué queréis algo tan peligroso...?{P} Bueno, no preguntaré...{P} Veamos..."{P}{1B04}"Esa flor crece durante años absorbiendo{NL} los nutrientes de los cadáveres.{P} Suele florecer en tumbas."{P}{1B04}"Pero unos pocos años no bastan;{NL} solo florece en cuerpos de décadas.{P} Buscad sitios así."{P}{1B04}"Sin saber de herboristería costará{NL} encontrarla...{P} Y si la encontráis, manejadla con cuidado."
+137	"Dentro de este gran árbol se recogen{NL} hierbas de muy buena calidad.{P} Mirando el suelo se encuentran muchas."{P}{1B04}"¿Cómo encontrarlas? Igual que las setas.{P} Sin saber de herboristería, todas{NL} parecen malas hierbas."
+138	"He conseguido un montón de objetos{NL} sin identificar.{P} El próximo que encuentre tendré que tirarlo."{P}{1B04}"Ay... pero a veces me paso una hora{NL} pensando que quizá lo que tiré{NL} era lo bueno..."{P}{1B04}"Como para decir: obispo, salve a{NL} este pobre desgraciado."
+139	En la pared del árbol crece algo como hierbas.
+140	En el suelo hay un mineral más brillante.
+141	En el suelo hay un mineral negro y duro,{NL}quizá cambiado por el calor.
+142	En el suelo hay un mineral blanco,{NL}casi translúcido, como un hueso.
+143	Ves algo brillante en el suelo.
+144	Todas tus tablillas empiezan a brillar.
+145	Las tablillas brillaron con fuerza{NL}y desaparecieron...{P}{1B04}Entonces resonó una voz en tu cabeza.
+146	?
+147	(Tú que reuniste los dieciséis fragmentos...{P} tras recibir la revelación divina...{P} te espero en lo alto de la torre...)
+148	Con tu pico podrías{NL}extraer mineral.
+149	Pero no tienes pico, así que{NL}no puedes extraer nada.
+150	Con tu hacha podrías{NL}talar esto.
+151	Pero no tienes hacha, así que{NL}no puedes talar nada.
+152	"Como ves, aquí hay musgo{NL} por todas partes, y el olor a moho{NL} me resulta insoportable."{P}{1B04}"...Buaj."
+153	Hay un pilar de madera que parece{NL}más robusto que los demás.
+154	Sería buena madera para el posadero,{NL}pero no tienes con qué cortarla.{P}{1B04}Harían falta un hacha{NL}o una sierra.
+155	Con tu hacha podrías{NL}cortar esta madera.
+156	"...Uf... uf...{P} Me animé y llegué hasta el fondo,{NL} pero la vuelta se hace durísima..."{P}{1B04}"Solo avanzo pensando en que{NL} me llevaré este tesoro sí o sí..."{P}{1B04}"Volver paso a paso, temblando,{NL} tiene su emoción."
+157	"El otro día me crucé en la cueva{NL} con los recogedores del templo."{P}{1B04}"Fueron directos al cadáver que{NL} les habían encargado...{P} e ignoraron al moribundo de al lado."{P}{1B04}"Al verlo pensé que también hacen{NL} falta compañeros que lo encarguen.{P} Dejándoles el dinero..."
+158	Hay un agujero en la pared.{P}Al mirar, unos bichitos{NL}se retuercen dentro...
+159	"Últimamente... en este árbol hay hadas{NL} que no son como nosotras."{P}{1B04}"Las vi matando a mis compañeras...{P} Por eso, cuando las veo,{NL} me escondo para que no me vean."{P}{1B04}"Antes era un sitio tranquilo{NL} lleno de hadas volando..."
+160	Las hadas que te atacaron antes{NL}se han reunido en un punto.
+161	"Vosotros... habéis matado a los nuestros..."
+162	Las hadas se juntaron en una{NL}gran sombra que se abalanzó sobre ti.
+163	La gran sombra se deshizo en pedazos{NL}volviendo a su forma de hadas.{P}{1B04}Al caer pareció un niño humano por un{NL}instante, pero se esfumó sin poder verlo.
+164	La pared brilla débilmente.{P}Parece que brilla la savia del árbol.
+165	Al cortar la pared del árbol{NL}brota savia brillante.{P}{1B04}¡Entonces de los huecos del árbol{NL}surgen monstruos atraídos por ella!
+166	La savia brillante rezuma{NL}por el corte.
+167	"Yo, un servidor, me hice ninja, clase{NL} avanzada, siendo aventurero novato."{P}{1B04}"Ser ninja estaba muy bien, pero{NL} mis compañeros dicen que no sirvo{NL} porque subo de nivel muy despacio..."{P}{1B04}"Así que me retiro a la montaña...{P} digo, al árbol, a entrenar."{P}{1B04}"¿Eh? ¿Que hablo raro?{P} Primero se empieza por la forma...{P} ...es lo que hay."
+168	"A veces las mazmorras tienen{NL} interruptores en las paredes."{P}{1B04}"Los pulsas y muchas veces{NL} no sabes qué ha pasado.{P} Y a veces ni se ve el interruptor."{P}{1B04}"Aunque fuera para proteger su tesoro,{NL} quienes usaban esto lo pasarían mal."
+169	Un hada yace boca arriba.{P}{1B04}Al acercarte,{NL}brilla y desaparece como espuma.
+170	Hay un hada herida, moribunda.
+171	"Nuestra... madre...{P} la controla... algo..."{P}{1B04}"Por fa...vor... a todas...{NL} sal...vad..."
+172	Dicho esto, el hada murió{NL}y desapareció como espuma.
+173	Goblin
+174	"¡¿QUIÉN... SOIS?!{P} ¡NO ENTRÉIS EN{NL} NUESTRO TERRITORIO!
+175	Esto parece la guarida de los{NL}goblins que raptaron a los niños.
+176	"¡¿QUIÉN... SOIS?!{P} ¡¿A QUÉ VENÍS?!"
+177	En una sala amplia, muchos goblins{NL}rodean a los niños mientras bailan{NL}de forma siniestra.
+178	Goblin A
+179	"¿A CUÁL LE TOCA AHORA?{P} AL QUE TENGA DELANTE{NL} CUANDO ACABE DE BAILAR."
+180	Goblin B
+181	"QUE TOQUE UN GORDITO."
+182	Goblin C
+183	"QUE TOQUE UNA NIÑA."
+184	Goblin D
+185	"QUIETO, QUIETO.{P} PRIMERO LA CARNE DURA."
+186	Un goblin te está mirando.{P}{1B04}Los demás goblins se acercan{NL}con mirada feroz{NL}empuñando sus cuchillos.
+187	Acabas con los goblins.
+188	Niño
+189	"Ah... ah... yo..."
+190	Niña
+191	"..............."
+192	Los niños están aterrados.{P}Decides llevártelos de vuelta.
+193	Al fondo de la guarida hay un cuarto{NL}con huesos pequeños esparcidos...{P}{1B04}Al fondo hay varios mapas viejos.{P}Parecen mapas mágicos.
+194	Al fondo de la guarida hay un cuarto{NL}con huesos pequeños esparcidos...
+195	Un hada yace en el suelo.{P}Casi sin aliento, intenta decir algo{NL}y te tiende la mano.{P}{1B04}Pero al acercarte, su mano se deshace{NL}y desaparece como espuma.
+196	Slurp... slurp...{P}{1B04}Oyes un ruido siniestro.{P}Miras a tu alrededor y no ves nada.{P}{1B04}¡Entonces un monstruo horrendo{NL}atraviesa el techo!
+197	La pared de raíces del árbol está{NL}cubierta de un líquido negro y espeso.{P}{1B04}¿Será savia del gran árbol?{P}Montones de bichos se agolpan{NL}para sorberlo.
+198	Llegas a un claro lleno de raíces gruesas.
+199	Al acercarte, en la base de la raíz{NL}aparece un rostro y una voz resuena{NL}en tu cabeza.

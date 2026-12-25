@@ -1,0 +1,52 @@
+b0c80	112	0,1,2	Ver ficha
+b0c80	132	0,1,2	Tasar todo
+b0c80	152	0,1,2	Orden
+b0c80	172	0,1,2	Hablar
+b0c80	192	0,1,2	Volver
+b0c80	212	0,1,2	Mapa mundi
+b0c80	232	0,1,2	Hechizos
+b0c80	252	0,1,2	Objetos
+b0c80	292	0,1,2	Habilidad
+b0c80	312	0,1,2	Repartir oro
+b0c80	332	0,1,2	Juntar oro
+b0c80	352	0,1,2	Volver
+b0c80	372	0,1,2	Equipo
+b0c80	392	0,1,2	Usar
+b0c80	392	3	Volver
+b0c80	412	0,1,2	Dar
+b0c80	412	3	Volver
+b0c80	432	0,1,2	Tirar
+b0c80	432	3	Volver
+b0c80	452	0,1,2	Tasar
+B	b0c80	342	120	389	131	N.º acc.	l
+B	b0c80	390	120	437	131	Rompe arma	l
+B	b0c80	438	120	485	131	Rompe arm.	l
+B	b0c80	342	132	389	143	Aliento	l
+B	b0c80	390	132	437	143	Alc. ∞	l
+B	b0c80	438	132	485	143	Huida	l
+B	b0c80	342	144	389	155	Refuerzo	l
+B	b0c80	390	144	425	155	Princ.	l
+B	b0c80	426	144	461	155	Sec.	l
+B	b0c80	462	144	497	155	Cab.	l
+B	b0c80	342	156	377	167	Cuerpo	l
+B	b0c80	378	156	413	167	Manos	l
+B	b0c80	414	156	449	167	Pies	l
+B	b0c80	450	156	485	167	Acc. 1	l
+B	b0c80	342	168	377	179	Acc. 2	l
+B	b0c80	378	168	401	179	Tipo	l
+B	b0c80	402	168	449	179	Mod. CA	l
+B	b0c80	450	168	473	179	Alc.	l
+B	b0c80	342	180	389	191	Precisión	l
+B	b0c80	390	180	437	191	Daño	l
+B	b0c80	450	180	497	191	Ataques	l
+B	b0c80	392	196	404	207	B	l
+B	b0c80	407	196	431	207	N	l
+B	b0c80	434	196	446	207	M	l
+B	b0c80	395	214	438	222	Resist.	c
+B	b0c80	448	214	491	222	Sec.	c
+B	b0c80	395	226	438	234	Princ.	c
+B	b0c80	448	226	491	234	Atq. elem.	c
+B	b0c80	395	238	438	246	Res. mag.	c
+B	b0c80	448	238	491	246	Def. elem.	c
+B	b0c80	172	81	338	88	Rutina de acción	c
+B	b0c80	12	258	173	265	Info. mazmorra	c

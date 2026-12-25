@@ -1,0 +1,115 @@
+B	2f5480	2	67	112	77	Mostrar apodo	r
+B	2f5480	2	79	112	89	Volumen música	r
+B	2f5480	2	91	112	101	Volumen efectos	r
+B	2f5480	2	103	112	113	Animar ayuda	r
+B	2f5480	2	115	112	125	Velocidad diálogo	r
+B	2f5480	2	127	112	137	Recordar cursor	r
+B	2f5480	2	139	112	149	Voz al caer	r
+B	2f5480	2	151	112	161	Sonido aventureros	r
+B	2f5480	2	163	112	173	Sonido monstruos	r
+B	2f5480	2	175	112	185	Efectos combate	r
+B	2f5480	2	187	112	197	Ver refuerzos	r
+B	2f5480	2	199	112	209	Veloc. combate	r
+B	2f5480	2	211	112	221	Renombrar hechizos	r
+B	2f5480	2	223	112	233	También enemigos	r
+B	2f5480	2	235	112	245	Formato registro	r
+B	2f5480	2	247	112	257	Nombre en registro	r
+B	2f5480	181	67	258	77	Ver PV/CA	c
+B	2f5480	122	91	189	101	Sí	c
+B	2f5480	195	91	261	101	No	c
+B	2f5480	122	103	189	113	Recordar todo	c
+B	2f5480	195	103	261	113	Por defecto	c
+B	2f5480	181	115	258	125	Ver PV/CA	c
+B	2f5480	122	139	189	149	Sí	c
+B	2f5480	195	139	261	149	No	c
+B	2f5480	122	151	189	161	Recordar todo	c
+B	2f5480	195	151	261	161	Por defecto	c
+B	2f5480	122	163	189	173	Cambiar	c
+B	2f5480	195	163	261	173	No cambiar	c
+B	2f5480	122	175	189	185	Persiana	c
+B	2f5480	195	175	261	185	Ventana	c
+B	2f5480	122	187	189	197	Nombre	c
+B	2f5480	195	187	261	197	Apodo	c
+B	2f5480	122	199	189	209	Cambiar	c
+B	2f5480	195	199	261	209	No cambiar	c
+B	2f5480	122	211	189	221	Persiana	c
+B	2f5480	195	211	261	221	Ventana	c
+B	2f5480	122	223	189	233	Nombre	c
+B	2f5480	195	223	261	233	Apodo	c
+B	2f5480	195	235	261	245	Igual	c
+B	2f5480	195	247	261	257	Igual	c
+B	2f5480	6	31	112	40	Datos actuales	c
+B	2f5480	124	31	168	40	Guardado	c
+B	2f5480	188	31	252	40	Más rarezas	c
+B	2f5480	5	43	67	52	Eventos	c
+B	2f5480	4	55	252	64	Panel del grupo	c
+B	2f5480	260	31	298	40	Inscritos	c
+B	2f5480	306	31	360	40	Tiempo	c
+B	2f5480	369	31	433	40	Objetos	c
+B	2f5480	441	31	503	40	Monstruos	c
+B	2f5480	358	62	437	72	Posición actual	l
+B	2f5480	358	74	437	84	Entrada/salida	l
+B	2f5480	358	86	437	96	Evento	l
+B	2f5480	358	98	437	108	Fuente	l
+B	2f5480	358	110	437	120	Puerta	l
+B	2f5480	358	122	437	132	Puerta cerrada	l
+B	2f5480	358	134	437	144	Puerta evento	l
+B	2f5480	358	146	437	156	Monstruo	l
+B	2f5480	358	158	437	168	Piedra	l
+B	2f5480	358	170	437	180	Zona oscura	l
+B	2f5480	358	182	505	192	Agua / suelo resbaladizo	l
+B	2f5480	358	194	505	204	Zona antimagia	l
+B	2f5480	358	206	505	216	Grupo aniquilado	l
+B	2f5480	358	218	505	228	Prohibido teleportarse aquí	l
+B	2f5480	453	62	509	72	Subida	l
+B	2f5480	453	74	509	84	Bajada	l
+B	2f5480	453	86	509	96	Suelo móvil	l
+B	2f5480	453	98	509	108	Giratorio	l
+B	2f5480	453	110	509	120	Suelo daño	l
+B	2f5480	453	122	509	132	Rampa	l
+B	2f5480	453	134	509	144	Foso	l
+B	2f5480	453	146	509	156	Portal	l
+B	2f5480	453	158	509	168	Salida	l
+B	2f5480	453	170	509	180	Jefe	l
+B	2f5480	260	67	308	76	Usar	c
+B	2f5480	260	79	308	88	Usar	c
+B	2f5480	266	91	308	100	Grande	c
+B	2f5480	266	103	308	112	Grande	c
+B	2f5480	266	115	308	124	Pequeña	c
+B	2f5480	266	127	308	136	Pequeña	c
+B	2f5480	266	139	308	148	Ninguno	c
+B	2f5480	266	151	308	160	Ninguno	c
+B	2f5480	266	163	332	172	No usar	c
+B	2f5480	270	236	330	245	Quitar azul	c
+B	2f5480	270	248	330	257	Quitar azul	c
+B	2f5480	342	236	403	245	Norte arriba	c
+B	2f5480	342	248	403	257	Avance arriba	c
+B	2f5480	2	259	112	269	Al pulsar abajo	r
+B	2f5480	2	271	112	281	Animación mover	r
+B	2f5480	2	283	112	293	Mostrar reloj	r
+B	2f5480	2	295	112	305	Panel del grupo	r
+B	2f5480	2	307	112	317	Orient. minimapa	r
+B	2f5480	2	319	112	329	Tamaño minimapa	r
+B	2f5480	122	259	189	269	Girar	c
+B	2f5480	195	259	261	269	Retroceder	c
+B	2f5480	122	271	189	281	Norte arriba	c
+B	2f5480	195	271	261	281	Avance arriba	c
+B	2f5480	122	283	189	293	5x5	c
+B	2f5480	195	283	261	293	Máximo	c
+B	2f5480	122	295	189	305	Girar	c
+B	2f5480	195	295	261	305	Retroceder	c
+B	2f5480	122	319	189	329	5x5	c
+B	2f5480	195	319	261	329	Máximo	c
+B	2f5480	125	307	400	317	Ajustes de estilo	c
+B	2f5480	4	333	78	346	Alerta	c
+B	2f5480	18	371	130	381	Importar caras	c
+B	2f5480	352	280	463	290	Importar estilos	r
+B	2f5480	352	293	463	303	Hospitalizar heridos	r
+B	2f5480	322	387	433	397	Servicios	r
+B	2f5480	322	399	433	409	Ver estado	r
+B	2f5480	322	411	433	421	Combate	r
+B	2f5480	352	423	448	433	Contraseña	r
+B	2f5480	338	435	448	445	Efecto del legado	r
+B	2f5480	355	447	416	457	Introducir	c
+B	2f5480	283	453	336	463	Búsqueda	c
+B	2f5480	282	426	331	436	Fama	l

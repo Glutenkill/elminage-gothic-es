@@ -1,0 +1,376 @@
+2115	A veces impide la cura natural del rival a fin de turno
+2157	Fusiona e invoca a los monstruos pactados; mientras, el grupo no actúa
+2461	Polite arqu.
+2659	Guerr.fier
+2750	Presencia
+2751	Herrer
+2752	Guardi
+2753	Profet
+2754	Custod
+2755	Doblemán
+2756	@JP
+2758	Ventanita
+2759	Texto descr.
+2760	Gran luz
+2761	Campana mal
+2762	Hada morib.
+2763	Bruja volc
+2764	Misterio
+2765	Altar ce
+2766	Reino de Ishmag
+2767	Taberna de Dondun
+2768	Posada Hosburn
+2769	Tienda Judgebol
+2770	Templo Rohagr
+2771	Castillo Ish
+2772	Aldea Igdra
+2773	Plaz
+2774	Igle
+2775	Palacio Roscadil
+2776	Atalaya
+2777	Lumistenes estelar
+2779	Templo Rafa
+2780	Consejo
+2781	Ciudad Teridon
+2782	Cuartel g.
+2783	Casa Mafdsalim
+2784	Elminage
+2785	Hawkeye
+2786	Sun
+2787	Moopy
+2788	Walter
+2789	Prio
+2790	Yoshina
+2791	Mir
+2792	Tucker
+2839	Jefe
+2840	Lanz
+2841	Entr
+2842	Geni
+2843	Ágil
+2844	Carn
+2845	Inge
+2846	Inqu
+2883	Sobrenom
+2884	Carácter
+2885	Hobbit
+2886	Con esto puedes respirar bajo
+2887	el agua, ¿eh?
+2888	Con ello podrás explorar las
+2889	mazmorras bajo el agua,
+2890	seguro.
+2891	Hierro élfico × Vectreim
+2892	Vectreim × Orart triple
+2893	Te muestra cuántos bloques
+2894	hay alrededor.
+2895	Si sueles perderte, mejor
+2896	que lo fabriques.
+2897	Con esto los bloques de piedra
+2898	no serán un problema, ¿no?
+2899	Acero Dvel × Orart triple
+2900	Vectreim × Lapislázuli
+2901	Echa a los enemigos que te
+2902	esperan tras las puertas.
+2903	Al sonar huyen todos los de
+2904	la planta, pero los cofres
+2905	que dejan... ya sabes.
+2906	Hierro élfico × Lapislázuli
+2907	Lapislázuli × Orart triple
+2908	Hace volver a los enemigos.
+2909	Vuelven todos, pero luego hay
+2910	que pelear uno a uno...
+2911	Acero Dvel × Vectreim
+2912	Orart triple × Piedra molino
+2913	Te marca en el mapa dónde
+2914	esperan los enemigos fijos,
+2915	¿eh?
+2916	Con solo llevarlo ya sirve;
+2917	haz uno, hazme caso.
+2918	Acero Dvel × Lapislázuli
+2919	Hierro élfico × Piedra molino
+2920	...Si os aniquilan y llevas
+2921	esto, te llevan al pueblo
+2922	solo.
+2923	¿El qué? El cadáver, hombre.
+2924	En fin, fabrícalo como
+2925	seguro.
+2926	Acero Dvel × Piedra molino
+2927	Hierro élfico × Orart triple
+2928	Te dice el nivel del enemigo
+2929	al encontrarlo.
+2930	Si la diferencia es enorme,
+2931	huir no es mala idea. ¡Aún
+2932	eres joven, no te mueras!
+2933	Vectreim × Piedra molino
+2934	En el mundo hay leyes que no
+2935	podemos medir. Esto te las
+2936	muestra en números.
+2937
+2938	Qué son, compruébalo con tus
+2939	propios ojos.
+2940	Lapislázuli × Piedra molino
+2941	El fin último de la alquimia:
+2942	esto. Pero no se hace por
+2943	el método normal.
+2944	...Pues prueba algún método
+2945	un poquito peligroso.
+2946	Acción azar
+2947	Prioriza físico
+2948	Hechizos
+2949	Habilidad
+2950	Físico y hechizos
+2951	Físico y habilidades
+2952	Hechizo y habilidad
+2953	Solo Capilla impía
+2954	Solo Señor obrero
+2955	Solo samurái
+2956	Guardaespaldas (azar)
+2957	Curación
+2958	Emboscada
+2959	Solo Hilde
+2960	Inteligente
+2961	Prior.Ramiarf
+2962	Solo Ahadaram 1
+2963	Solo Ahadaram 2
+2964	Solo Ahadaram 3
+2965	Solo Ahadaram 4
+2966	Azar y ataque rápido
+2967	A mujeres
+2968	Guardaespaldas Zefal
+2969	Inteligente (mejorado)
+2970	Solo peón
+2971	Invocador 2ª fila
+2972	Guardaesp.
+2973	Guardaespaldas Führer
+2974	Manual (jugador)
+2975	Control
+2976	Fuego a 1 enemigo
+2977	Alta
+2978	Duerme a 1 (alta prob.)
+2979	@JP
+2980	Fuego a 1 fila
+2981	Frío a 1 enemigo
+2982	Media
+2983	Puede dormir a 1 fila
+2984	Envenena a 1 (alta prob.)
+2985	Rayo a 1 enemigo
+2986	Puede envenenar a 1 fila
+2987	Frío a 1 fila
+2988	Petrifica a 1 (alta prob)
+2989	Baja
+2990	Puede petrificar a 1 fila
+2991	Explosión neutra a todos
+2992	Pide a los dioses un gran milagro a cambio de un nivel.
+2993	Silencia a 1 (alta prob)
+2994	Cura veneno de 1 aliado
+2995	Puede silenciar a 1 fila
+2996	Baja 3 la AC de todo el grupo. Acumulable.
+2997	Cura parálisis a 1 aliado
+2998	Baja 2 la AC del grupo toda la aventura.
+2999	Mata a 1 (alta prob.)
+3000	Poder sagrado a 1 rival
+3001	Puede matar a 1 fila
+3002	Identifica trampas
+3003	Confunde a 1 (alta prob)
+3004	Puede confundir a 1 fila
+3005	Da "alcance ∞" a todo el grupo.
+3006	Hechiza a 1 (alta prob.)
+3007	Repara objetos rotos en combate del grupo.
+3008	Puede hechizar a 1 fila
+3009	Destruye objetos malditos.
+3010	Desarma trampa segura.
+3011	Cumple un deseo especial, pero se olvida al usarlo.
+3012	Pact
+3013	Pactar con monstruo
+3014	Vlvr
+3015	Devolver al invocado
+3016	Granada de Harmoni
+3017	Fuego a 1 enemigo.
+3018	Frío a 1 enemigo.
+3019	Puede dormir a 1 fila.
+3020	Envenena a 1 (alta prob.)
+3021	Petrifica a 1 (alta p.)
+3022	Hace flotar al grupo en la mazmorra.
+3023	Grieta que daña y a veces se traga al enemigo.
+3024	Puede petrificar a 1 fila.
+3025	Bendice las armas del grupo: dañan a espíritus y otros.
+3026	Silencia a 1 (alta prob)
+3027	Ilumina la mazmorra y revela mecanismos ocultos. Dura un tiempo.
+3028	Cura veneno de 1 aliado.
+3029	Puede silenciar a 1 fila.
+3030	Muestra aventureros muertos en esta planta.
+3031	Cura bastante a 1.
+3032	Cura parálisis a 1.
+3033	Ilumina la mazmorra y revela mecanismos ocultos. Sin límite.
+3034	Cura sueño, silencio, confusión, hechizo y miedo del grupo.
+3035	Vuelve al reino. Se olvida al usarlo.
+3036	Cura sueño, veneno, parálisis, silencio, confusión, hechizo y miedo.
+3037	Mata a 1 (alta prob.)
+3038	Pone la AC de 1 aliado a -20.
+3039	Cura todo el HP de 1 aliado y todo salvo maldición, muerte y ceniza.
+3040	Barrera que anula un aliento. Se puede acumular.
+3041	A cambio de toda tu magia, quita parte del HP a todo enemigo.
+3042	Cura bastante HP al grupo.
+3043	Puede matar a 1 fila.
+3044	Identifica trampas.
+3045	Oculta a 1 aliado del enemigo.
+3046	Sube la agilidad del grupo.
+3047	Confunde a 1 (alta prob.)
+3048	+1 ataque por turno al grupo. Acumulable.
+3049	Sube la resistencia mágica. Acumulable.
+3050	Anula los cambios de atributos en combate de todos.
+3051	Repara objetos rotos en combate del grupo.
+3052	Baja la resist. mágica enemiga. Acumulable.
+3053	Destruye objetos malditos.
+3054	Desarma la trampa seguro.
+3055	Pacta con un monstruo.
+3056	Invoca al monstruo pactado.
+3057	Devuelve al invocado.
+3058	Nada
+3059	Ahora es guerrero
+3060	Ahora es mago
+3061	Ahora es clérigo
+3062	Ahora es alquimista
+3063	Ahora es herbolario
+3064	Ahora es cazador
+3065	Ahora es juglar
+3066	Ahora es kannagi
+3067	Ahora es invocador
+3068	Ahora es valquiria
+3069	Ahora es señor
+3070	Ahora es samurái
+3071	Ahora es ninja
+3072	Cambió clase
+3073	Ahora es humano
+3074	Ahora es elfo
+3075	Ahora es enano
+3076	Ahora es gnomo
+3077	Ahora es hobbit
+3078	Ahora es hada
+3079	Ahora es hombre bestia
+3080	Ahora es dragonante
+3081	Ahora es diablesco
+3082	Ahora es títere
+3083	Ahora es ogro
+3084	Ahora es goblin
+3085	Cambió raza
+3086	Recibe la gracia vital
+3087	No puede recibir la gracia divina
+3088	Recibe gracia del cambio
+3089	Recibe gracia oscura
+3090	Recibe gracia espacial
+3091	Recibe gracia temporal
+3092	Recibe gracia del ser
+3093	Ahora es hombre
+3094	Ahora es mujer
+3095	Ahora es bueno
+3096	Ahora es neutral
+3097	Ahora es malo
+3098	Sube la fuerza
+3099	Sube la intel.
+3100	Sube la piedad
+3101	Sube la vital.
+3102	Sube la agilid.
+3103	Sube la suerte
+3104	Baja la fuerza
+3105	Baja la intel.
+3106	Baja la piedad
+3107	Baja la vital.
+3108	Baja la agilid.
+3109	Baja la suerte
+3110	Envejece 1 año
+3111	Rejuvenece 1
+3112	Envejece 10 años
+3113	Es puro/a
+3114	Aliento de fuego ahora
+3115	Aliento de hielo ahora
+3116	Aliento de rayo ahora
+3117	Aliento sagrado ahora
+3118	Aliento oscuro ahora
+3119	Aliento de sueño ahora
+3120	Aliento venenoso ahora
+3121	Aliento paralizante
+3122	Aliento silenciador
+3123	Aliento confusor ahora
+3124	Aliento hechizante
+3125	Aliento petrificador
+3126	Aliento mortal ahora
+3127	Cambió el aliento
+3128	Olvida todo hechizo
+3129	Los mapas vuelven a estar sin explorar
+3130	Sube el HP máximo
+3131	MP al máximo
+3132	MP de todos al máximo
+3133	MP a cero
+3134	MP de todos a cero
+3135	HP y estados de todos curados
+3136	Petrific
+3137	Petrific
+3138	Muere
+3139	Es ceniza
+3140	Se vuelve Malla hieloardi
+3141	No pasa nada. Parece que falta algo
+3142	Se vuelve Escudo diosa
+3143	Se vuelve Capa sueño
+3144	Se vuelve Hoja carmesí
+3145	Se vuelve Anillo alia
+3146	Se vuelve inrō
+3147	Se vuelve Fundoshi-1
+3148	Recibe una bendición por su vida
+3149	A alguien le cambia el sexo
+3150	Surgen letras misteriosas
+3151	Una luz mágica lo envuelve
+3152	No pasa nada
+3153	Calvo
+3154	Las llamas de pasión los rodean
+3155	Falta alguien
+3156	La vara del registro brilla de fama
+3157	Aún no puedes ofrecer fama
+3158	Poder del pacto
+3159	Ya tiene el poder del pacto
+3160	Surge un impulso extraño
+3161	Gana GP a cambio de su experiencia.
+3162	¿Qué saldrá?
+3163	Duerme al rival
+3164	Daño mágico x2
+3165	Envenena al rival
+3166	Nadie ataca físico
+3167	Silencia al rival
+3168	Papa
+3169	Hechiza al rival
+3170	Sube la evasión
+3171	Daño x2 contra buenos
+3172	Orden de turno al azar
+3173	Daño de ataque x2
+3174	Daño x2 contra malos
+3175	Confunde al rival
+3176	Todos aciertan
+3177	El rival huye
+3178	El grupo se cura entero
+3179	El débil queda moribundo; fin
+3180	Todos pierden defensas
+3181	Agil.mod
+3182	Suerte m
+3183	Daño
+3184	Piedras
+3185	Uno
+3186	Agui
+3187	Drenaje mágico
+3188	Gas ve
+3189	Bomb
+3190	Espectros
+3191	Maldición cobra
+3192	Ojo demonio
+3193	Explosión clérigos
+3194	Cofrec
+3195	Contragolpe
+3196	Beso diosa
+3197	Teleportador
+3198	Explota hechizos
+3199	Cuev
+3200	Gruta
+3201	Gale
+3202	Hiel
+3203	Cueva vi
+3204	Ruinas a
+3205	Alambre

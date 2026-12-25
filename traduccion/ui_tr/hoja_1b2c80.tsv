@@ -1,0 +1,58 @@
+B	1b2c80	200	80	227	91	P/S	l
+B	1b2c80	228	80	255	91	Alc.	l
+B	1b2c80	332	80	403	91	CA global	l
+B	1b2c80	404	80	451	91	Res.mag.	l
+B	1b2c80	0	80	139	91	Prob. efecto/resist.(%)	l
+B	1b2c80	152	80	199	91	Sin lím.	l
+B	1b2c80	0	92	35	103	Invers.	l
+B	1b2c80	36	92	71	103	EP gan.	l
+B	1b2c80	72	92	119	103	Sin tasar	l
+B	1b2c80	120	92	179	103	Bajar CA	l
+B	1b2c80	180	92	227	103	Sin lím.	l
+B	1b2c80	228	92	253	103	Sexo	l
+B	1b2c80	256	92	281	103	Raza	l
+B	1b2c80	284	92	309	103	Alin.	l
+B	1b2c80	312	92	383	103	+Ataques	l
+B	1b2c80	384	92	431	103	Velocid.	l
+B	1b2c80	0	104	59	115	Pericia+	l
+B	1b2c80	60	104	119	115	Arma base	l
+B	1b2c80	120	104	143	115	Peri.	l
+B	1b2c80	144	104	167	115	Min.	l
+B	1b2c80	398	104	445	115	Lib.maná	l
+B	1b2c80	216	116	263	127	Edad	l
+B	1b2c80	276	116	323	127	Bonus	l
+B	1b2c80	324	116	395	127	Esc.aliento	l
+B	1b2c80	396	116	459	127	Éxito robo	l
+B	1b2c80	0	128	71	139	Uso almacén	l
+B	1b2c80	72	128	107	139	Guard.	l
+B	1b2c80	108	128	155	139	Elige sexo	l
+B	1b2c80	156	128	203	139	Elige alin.	l
+B	1b2c80	392	128	455	139	Rápidos rest.	l
+B	1b2c80	120	140	159	155	Vender	l
+B	1b2c80	160	140	191	155	Compra	l
+B	1b2c80	208	157	255	168	Cura est.	l
+B	1b2c80	256	156	303	167	Cura/turno	l
+B	1b2c80	423	156	458	167	Oro	l
+B	1b2c80	168	168	207	179	Esperado	l
+B	1b2c80	208	168	308	179	△: orden asc.	l
+B	1b2c80	309	168	409	179	□: orden desc.	l
+B	1b2c80	374	192	443	203	Usos restantes	l
+B	1b2c80	407	204	426	215	Uso	l
+B	1b2c80	433	204	452	215	Act.	l
+B	1b2c80	190	105	322	114	Prob. efecto/resist.(%)	c
+B	1b2c80	356	157	412	166	Monstruo	c
+B	1b2c80	284	217	464	225	Lista de hechizos	c
+B	1b2c80	257	80	284	91	Mald.	l
+B	1b2c80	292	80	322	91	Efecto	l
+B	1b2c80	326	104	397	115	Esc. drenaje	l
+B	1b2c80	209	128	247	139	Mago	l
+B	1b2c80	265	128	291	139	Cléri.	l
+B	1b2c80	295	128	334	139	Alquim.	l
+B	1b2c80	352	128	377	139	Invoc.	l
+B	1b2c80	315	156	339	167	Resist.	l
+B	1b2c80	155	156	205	167	Bonus	l
+B	1b2c80	389	32	432	41	Efecto	c
+B	1b2c80	392	62	434	71	Sin límite	c
+B	1b2c80	438	31	473	42	Min. 2	l
+B	1b2c80	438	44	473	55	Min. 1	l
+B	1b2c80	412	141	458	150	Aventurero	c
