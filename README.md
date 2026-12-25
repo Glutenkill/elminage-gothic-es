@@ -22,7 +22,7 @@ Traducción no oficial al español de España de **Elminage Gothic: Ulm Zakir to
 - Pantalla de aviso legal.
 - Fuente con tildes, ñ, ¡ y ¿.
 
-Queda en japonés:
+Queda en japonés, a propósito, para que todo se vea bien. Son textos que no caben en su espacio, y meterlos obligaría a recolocar la interfaz y quedaría peor:
 
 - Algunos nombres que no caben en su espacio.
 - Kanji sueltos de una sola letra (tipos de monstruo, elementos).
