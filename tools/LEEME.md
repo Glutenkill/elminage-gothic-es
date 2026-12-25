@@ -23,6 +23,7 @@ Python 3 con `pycdlib`, `numpy`, `Pillow`, `opencv-python` y `websocket-client`.
 | `layout_rects.py`, `rects_on_sheet.py` | Saca la tabla de recortes de sprites y la dibuja sobre una hoja. |
 | `logo_text.py` | Texto con contorno sobre el logo (título y crédito). |
 | `omikuji_card.py` | Carta de la habilidad Augurio. |
+| `img_text.py` | Sustituye texto pintado sobre imágenes (p. ej. LOADING → CARGANDO). |
 | `cell_detect.py`, `label_detect.py`, `button_detect.py` | Detectores automáticos (experimentales). |
 
 ## Emulador (PPSSPP sin pantalla)

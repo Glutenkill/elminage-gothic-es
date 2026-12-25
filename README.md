@@ -12,7 +12,7 @@ Traducción no oficial al español de España de **Elminage Gothic: Ulm Zakir to
 
 ## Estado
 
-**Beta 5.** El juego se puede jugar entero en castellano:
+**Beta 6.** El juego se puede jugar entero en castellano:
 
 - Diálogos, eventos, opciones y elecciones.
 - Objetos, monstruos, hechizos, habilidades, misiones y textos de ayuda.
@@ -36,7 +36,7 @@ Queda en japonés, a propósito, para que todo se vea bien. Son textos que no ca
    - CRC32: `87A43969`
    - MD5: `287a287dc6ffa4bfd4fcc482842a08bd`
    - SHA-1: `746ba98f3e4d0d47d925d373f04258092e0d3ce1`
-2. Aplica `parche/Elminage Gothic ES beta5.xdelta` con **xdelta** (Delta Patcher en PC, o UniPatcher en Android).
+2. Aplica `parche/Elminage Gothic ES beta6.xdelta` con **xdelta** (Delta Patcher en PC, o UniPatcher en Android).
 3. Juega la ISO resultante.
 
 ## Dónde funciona
