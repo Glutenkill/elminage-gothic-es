@@ -1,0 +1,196 @@
+11279	Piedra
+11291	Capa
+11308	Roca
+11340	Llave torre: cueva
+11342	Llave torre: gruta
+11343	Llave torre: árbol
+11344	Llave torre: mina
+11345	Llave torre: hielo
+11346	Llave torre: viento
+11347	Llave torre: iglesia
+11348	Llave torre: agua
+11349	Llave torre: luz
+11350	Llave torre: mansión
+11351	Llave torre: tumba
+11352	Llave torre: volcán
+11353	Llave torre: templo
+11354	Llave torre: titán
+11355	Llave torre: cable
+11356	Llave torre: torre
+11501	En combate no se pueden usar hechizos de curación.
+11504	El daño a los aventureros se duplica.
+11506	El daño a los aventureros se triplica.
+11509	El daño a los aventureros se quintuplica.
+11512	Con más de media vida, inmune a decapitación y muerte instantánea.
+11515	Puede curar estados alterados que no sanan solos.
+11517	Mata de un golpe a las invocaciones.
+11941	Anillo oxidado
+11957	Mago (falso)
+11961	Amo monstruoso
+11964	Buscan a su hija
+11974	Nido goblin: cuarto
+11975	Nido goblin: sala
+11986	Sala A
+11987	Sala B
+11988	Sala C
+12004	Huevo de araña 1
+12005	Huevo de araña 2
+12006	Huevo de araña 3
+12007	Huevo de araña 4
+12008	Huevo de araña 5
+12009	Huevo de araña 6
+12015	Muñeca rota 1
+12016	Muñeca rota 2
+12017	Muñeca rota 3
+12018	Muñeca rota 4
+12019	Muñeca rota 5
+12036	Guardián cadena 1
+12037	Guardián cadena 2
+12038	Guardián cadena 3
+12039	Guardián cadena 4
+12040	Guardián cadena 5
+12041	Guardián cadena 6
+12042	Guardián cadena 7
+12047	Nace un hada negra
+12053	Arma maldita 1
+12054	Arma maldita 2
+12062	Romper espada 1
+12063	Romper espada 2
+12064	Romper espada 3
+12065	Romper espada 4
+12066	Romper espada 5
+12092	Sala Jacobis
+12097	Casino
+12229	Sube 3 la CA de un enemigo. Acumulable.
+12230	Hace levitar al grupo y reduce las emboscadas. Repetirlo lo anula.
+12231	Abre una grieta que daña y a veces engulle al enemigo.
+12232	Sube 2 la CA de todos los enemigos. Acumulable.
+12233	Teletransporta a un lugar visitado. En combate, a un punto al azar del piso.
+12241	Cura a un aliado.
+12242	Bendice las armas del grupo: lo que esté por debajo del 100% sube al 100%.
+12243	Ilumina el laberinto durante un tiempo.
+12245	Indica dónde están los personajes muertos.
+12246	Ilumina el laberinto sin límite de tiempo.
+12247	Cura a todo el grupo.
+12248	Cura sueño, silencio, confusión, encanto y miedo al grupo.
+12249	La guía divina te devuelve a Transhelda. Se olvida al usarlo.
+12250	Cura al grupo todo estado salvo petrificación, muerte y cenizas.
+12251	Pone la CA de un aliado en VL (-20).
+12252	Crea una barrera que anula una vez un drenaje. Acumulable.
+12253	Cura toda la vida de un aliado y sus estados salvo muerte y cenizas.
+12254	Puede revivir a un aliado muerto.
+12255	Crea una barrera que anula una vez un aliento. Acumulable.
+12257	Cura la vida de todo el grupo.
+12258	Revive con seguridad a un aliado muerto.
+12259	Aliento que causa la mitad de tu vida actual en daño. Máx. 200.
+12260	Igual que el aliento; también se reduce a la mitad con cada uso.
+12261	Paraliza con alta probabilidad a un enemigo.
+12262	Puede paralizar a una fila enemiga.
+12263	Da "oculto" a un aliado. No sirve si tiene "concentración".
+12265	Aumenta la velocidad del grupo.
+12266	Da 1 ataque más a un aliado. Acumulable.
+12268	Multiplica x1,5 la resistencia mágica del grupo. Acumulable.
+12269	Anula todos los hechizos de campo activos de ambos bandos.
+12270	Multiplica x0,7 la resistencia mágica enemiga. Acumulable.
+12271	Rayo arcoíris a un enemigo; más fuerte por cada ataque mágico del turno.
+12273	Al pactar, toma el nombre del monstruo
+12274	Invoca al monstruo pactado
+12276	Reduce a la mitad la vida de los enemigos.
+12278	Se sacrifica y causa a todos el daño de su vida actual.
+12279	Copia por completo los objetos del jugador.
+12280	Intercambia la fila delantera y trasera del grupo.
+12281	Retrocede su fila e invoca monstruos en el hueco.
+12313	Su clase pasa a ser Guerrero
+12314	Su clase pasa a ser Mago
+12315	Su clase pasa a ser Clérigo
+12316	Su clase pasa a ser Ladrón
+12318	Su clase pasa a ser Alquimista
+12319	Su clase pasa a ser Herborista
+12322	Su clase pasa a ser Cazador
+12326	Su clase pasa a ser Chamán
+12327	Su clase pasa a ser Invocador
+12328	Su clase pasa a ser Sacerdotisa
+12329	Su clase pasa a ser Señor
+12330	Su clase pasa a ser Samurái
+12331	Su clase pasa a ser Ninja
+12332	Cambia a una clase básica al azar.
+12333	Cambia a una clase media al azar.
+12334	Cambia a una clase superior al azar.
+12335	Cambia a una clase cualquiera al azar.
+12337	Su raza pasa a ser Humano
+12338	Su raza pasa a ser Elfo
+12339	Su raza pasa a ser Enano
+12340	Su raza pasa a ser Gnomo
+12341	Su raza pasa a ser Hobbit
+12342	Su raza pasa a ser Hada
+12343	Su raza pasa a ser Bestia
+12344	Su raza pasa a ser Dracónido
+12345	Su raza pasa a ser Diabólico
+12346	Su raza pasa a ser Autómata
+12347	Su raza pasa a ser Ogro
+12348	Su raza pasa a ser Goblin
+12349	Raza al azar (Humano a Diabólico)
+12350	Raza al azar (Humano a Goblin)
+12351	Raza al azar (Humano a Autómata)
+12353	Recibe la protección de Ildraha
+12354	Recibe la protección de Ashtel
+12355	Recibe la protección de Rogera
+12356	Recibe la protección de Void
+12357	Recibe la protección de Naru
+12358	Recibe la protección de Dehain
+12360	Su sexo pasa a ser hombre
+12361	Su sexo pasa a ser mujer
+12362	Su alineamiento pasa a Bueno
+12363	Su alineamiento pasa a Neutral
+12364	Su alineamiento pasa a Malvado
+12365	Fuerza +1 (sin pasar el límite de la raza)
+12366	Inteligencia +1 (sin pasar el límite)
+12367	Piedad +1 (sin pasar el límite de la raza)
+12368	Vitalidad +1 (sin pasar el límite de la raza)
+12369	Agilidad +1 (sin pasar el límite de la raza)
+12370	Suerte +1 (sin pasar el límite de la raza)
+12371	Fuerza -1. No baja de 2.
+12372	Inteligencia -1. No baja de 2.
+12373	Piedad -1. No baja de 2.
+12374	Vitalidad -1. No baja de 2.
+12375	Agilidad -1. No baja de 2.
+12376	Suerte -1. No baja de 2.
+12377	Edad +1.
+12378	Edad -1.
+12379	Edad +10.
+12380	Los cambios de clase vuelven a 0.
+12381	Su aliento pasa a ser de fuego
+12383	Su aliento pasa a ser de hielo
+12384	Su aliento pasa a ser de rayo
+12385	Su aliento pasa a ser sagrado
+12386	Su aliento pasa a ser oscuro
+12387	Su aliento pasa a ser de sueño
+12388	Su aliento pasa a ser de veneno
+12389	Su aliento pasa a ser de parálisis
+12390	Su aliento pasa a ser de silencio
+12391	Su aliento pasa a ser de confusión
+12392	Su aliento pasa a ser de encanto
+12393	Su aliento pasa a ser de piedra
+12394	Su aliento pasa a ser de muerte
+12395	El tipo de aliento cambia al azar
+12398	Todos los mapas vuelven a estar sin explorar
+12400	Vida máxima +1 a 20.
+12401	Recupera todos los PM.
+12402	Todo el grupo recupera todos los PM.
+12403	Los PM quedan a 0.
+12404	Los PM de todo el grupo quedan a 0.
+12405	Cura la vida y los estados de todo el grupo.
+12417	El usuario muere y pasa a Clérigo
+12418	Alguien del grupo cambia de sexo al azar
+12420	Eventos completados
+12421	Monstruos vistos
+12422	Objetos completados
+12424	Cambia las 2 primeras letras del nombre y apodo por "Calvo".
+12473	Recibe daño
+12476	Pierde 1 PM de cada nivel
+12482	Paraliza o petrifica a quien sepa hechizos de mago.
+12484	Paraliza o petrifica a quien sepa hechizos de clérigo.
+12485	Edad +1 a 5
+12487	Edad -1
+12488	Combate contra un mímico
+12489	Te teletransporta a un punto al azar del piso

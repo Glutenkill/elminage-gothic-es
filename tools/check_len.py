@@ -3,7 +3,8 @@
 Uso: check_len.py unicos.tsv tr_*.tsv"""
 import sys; sys.path.insert(0, __file__.rsplit('/',1)[0]); import elminage_text as e
 lim = {}
-for l in open(sys.argv[1], encoding='utf-8').read().splitlines():
+for l in open(sys.argv[1], encoding='utf-8').read().split('\n'):
+    if l.count('\t') < 2: continue
     i, n, t = l.split('\t', 2); lim[i] = int(n)
 tr = {}
 for f in sys.argv[2:]:

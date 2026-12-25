@@ -28,7 +28,7 @@ def dec(b):
 # Tildes: glifos dibujados sobre katakana de medio ancho 0xA6-0xB4 (ver font_accents.py)
 ACENTOS = 'áéíóúñ¡¿ÁÉÍÓÚÑü'
 FALLBACK = str.maketrans({**{c: chr(0xFF66+i) for i, c in enumerate(ACENTOS)},
-                          **dict(zip('Üºªōāūöæ', 'UoaoauoE'))})
+                          **dict(zip('Üºªōāūöæ«»“”', 'UoaoauoE""""'))})
 def enc(s):
     s = s.translate(FALLBACK)
     out = b''
