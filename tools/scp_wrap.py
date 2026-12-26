@@ -2,11 +2,13 @@
 """Reajusta los saltos de linea de los dialogos ya traducidos dentro de SCP.BIN (Elminage Gothic PSP)
 sin cambiar el tamano del archivo. Cada mensaje es 0x8B texto ... 1B00; 1B0D = salto, 1B01 = pagina.
 Usa los espacios de relleno del final del mensaje. Si no cabe, deja el mensaje como estaba.
-Uso: scp_wrap.py entrada.BIN salida.BIN [ancho=36] [lineas=3]"""
+Uso: scp_wrap.py entrada.BIN salida.BIN [ancho=36] [lineas=3] [todo]
+Con fuente estrecha de 7 px (font_narrow.py) usar ancho 50."""
 import sys
 src, out = sys.argv[1], sys.argv[2]
 W = int(sys.argv[3]) if len(sys.argv) > 3 else 36
 H = int(sys.argv[4]) if len(sys.argv) > 4 else 3
+FORCE = len(sys.argv) > 5 and sys.argv[5] == 'todo'  # reajusta todos los mensajes (p.ej. tras poner fuente estrecha)
 d = bytearray(open(src, 'rb').read())
 
 def ok_byte(b):  # ASCII imprimible o glifos de acentos (0xA6-0xB4)
@@ -56,7 +58,7 @@ while True:
     e = d.find(b'\x1b\x00', i + 1)
     if e < 0 or e - i > 1200: i += 1; continue
     seg = bytes(d[i+1:e])
-    if not seg or not too_wide(seg): i += 1; continue
+    if not seg or not (FORCE or too_wide(seg)): i += 1; continue
     pages = parse(seg)
     if pages is None: i += 1; continue
     n += 1
