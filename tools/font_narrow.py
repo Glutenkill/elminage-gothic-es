@@ -46,6 +46,7 @@ for s in range(192):
     c=0x20+s
     if c<0x7f: g=render(chr(c))
     elif 0xa6<=c<0xa6+len(ACC): g=render(ACC[c-0xa6])
+    elif c==0xb5: g=render(',')  # coma alternativa (la ASCII sale con un ';' encima)
     else:
         ox=(s%25)*10; oy=(s//25)*16
         im=Image.new('L',(10,16)); im.putdata([old[oy+y][ox+x]*17 for y in range(16) for x in range(10)])

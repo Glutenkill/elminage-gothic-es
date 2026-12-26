@@ -1,0 +1,347 @@
+10014	Reino
+10015	Aldea
+10017	Cueva 1
+10019	Cueva 2
+10021	Cueva 3
+10023	Lago sub.
+10024	Casona
+10026	Ruinas
+10027	Calabozo
+10028	Templo
+10029	Coloso
+10030	Tras el final
+10031	Combate 1
+10032	Combate 2
+10033	Combate 3
+10034	Combate 4
+10035	Combate 5
+10036	Combate 6
+10037	Combate 7
+10038	Combate 8
+10039	Combate 9
+10040	Cofre
+10489	Galería Desaporia P1 norte
+10517	Tumba real P1 oeste
+10518	Tumba real P1 este
+10519	Tumba real P2 oeste
+10520	Tumba real P2 este
+10576	Despejado tarde
+10577	Despejado mañana
+10579	Despejado día
+10583	Nublado mañana
+10584	Nublado tarde
+10605	Qualia blanca
+10607	Ejecutor divino
+10615	Palacio del Sol
+10620	Altar de la luz
+10636	El cielo en la locura
+10642	El viento legendario
+10650	Clan de la noche
+10658	Trono del saber
+10661	Protector del mundo
+10664	Espada celeste
+10673	Clase básica
+10674	Clase media
+10675	Clase superior
+10677	Error de clase
+10796	Bolsa medicinas
+10874	Astillero
+10877	[Día] Templo de Lafa
+10878	[Noche] Consejo central
+10879	Cuartel de guardia
+10885	Puerta interior
+10887	Charla
+10935	Hablar con el de la izquierda
+10936	Hablas con el de la izquierda.
+10937	Hablar con el del centro
+10938	Hablas con el del centro.
+10939	Hablar con el de la derecha
+10940	Hablas con el de la derecha.
+10994	Alojar a todos
+11017	Guardar objetos
+11019	Sacar objetos
+11074	Vender en lote
+11088	Mezclar
+11109	Comprar
+11111	Vender
+11153	Rezar
+11174	Confiar
+11176	Recuperar cuerpo
+11187	Registrar
+11189	Borrar
+11190	Hablar
+11191	General
+11192	Combate
+11218	Nombre sin tasar
+11220	Precio
+11228	Efecto de uso
+11240	Precisión
+11248	Pericia
+11269	Látigo de fuego
+11270	Hiedra espinosa
+11271	Bonten
+11272	Báculo de fuego
+11273	Peso meteoro
+11274	Kunai
+11275	Shuriken
+11276	Espada venenosa
+11278	Wanyudo
+11280	Garras de mano
+11281	Garra de halcón
+11282	Espada famosa
+11283	Escudo maligno
+11284	Ala demoníaca
+11285	Yelmo estelar
+11286	Yelmo maligno
+11287	Traje ninja
+11288	Guantes ninja
+11289	Manoplas
+11290	Tabi ninja
+11292	Faja
+11293	Faja sucia
+11294	Talismán
+11295	Talismán exorc.
+11296	Talismán puro
+11297	Talismán santo
+11298	Talismán maldito
+11299	Talismán mágico
+11300	Talismán impío
+11301	Gran talismán
+11302	Antídoto
+11303	Kagura suzu
+11304	Piedra azul
+11305	Gota ilusoria
+11307	Hierbajo
+11309	Golpe
+11310	Corte
+11311	Estoc.
+11332	Llave lapislázuli
+11340	Llave torre: cueva
+11342	Llave torre: gruta
+11343	Llave torre: árbol
+11344	Llave torre: mina
+11346	Llave torre: viento
+11347	Llave torre: iglesia
+11350	Llave torre: mansión
+11352	Llave torre: volcán
+11353	Llave torre: templo
+11356	Llave torre: torre
+11388	Herborista
+11500	Tierra impura
+11501	En combate no se pueden usar hechizos de curación.
+11503	Torrente oscuro
+11504	El daño a los aventureros se duplica.
+11506	El daño a los aventureros se triplica.
+11508	Viento abismal
+11509	El daño a los aventureros se quintuplica.
+11511	Prueba de realeza
+11512	Con más de media vida, inmune a decapitación y muerte instantánea.
+11514	Regeneración
+11517	Mata de un golpe a las invocaciones.
+11903	Hierba curativa
+11904	Hierba despertar
+11905	Hierba antídoto
+11906	Hierba antiparálisis
+11921	Est.
+11922	Cort.
+11940	Espada del rey
+11942	Botiquín de madera
+11947	Hombre acurrucado
+11948	Cofre y ladrón
+11949	Sacerdote cambiado
+11950	Danza de sombras
+11951	Carcelero
+11953	Terremoto y volcán
+11954	Guerrero (auténtico)
+11955	Guerrero (falso)
+11956	Mago (auténtico)
+11958	Sombra negra
+11959	Sirviente
+11960	Hombre trastornado
+11962	Siervo del dios del agua
+11963	Altar de las ruinas
+11965	Siervo del dios del fuego
+11966	Recoger luz 1
+11967	Recoger luz 2
+11968	Recoger luz 3
+11969	Recoger luz 4
+11970	Recoger luz 5
+11971	Recoger luz 6
+11972	Recoger luz 7
+11973	Nido goblin: portero
+11976	Monstruo con tesoro
+11982	Guarida de ladrones
+11983	Tesoro de la guarida
+11984	Rumor del hielo
+11985	Hombre moribundo
+11989	Pista de las ruinas
+11990	Mineral resistente 1
+11991	Mineral resistente 2
+11992	Mineral resistente 3
+11993	Gran sombra
+11994	Siervo del dios árbol
+11995	Aventurero asustado
+11996	Piedra que llora 1
+11997	Piedra que llora 2
+11998	Piedra que llora 3
+11999	Piedra que llora 4
+12000	Piedra que llora 5
+12001	Siervo del dios viento
+12002	Guardián del cofre
+12003	Monstruo tuerto
+12010	Soldado del noble
+12011	Laboratorio misterioso
+12012	Estatua del ritual 1
+12013	Estatua del ritual 2
+12014	Estatua del ritual 3
+12020	Dragón de fuego
+12021	Pilar del sello
+12022	Espada clavada
+12023	Esfera roja
+12024	Quiere revivir al titán
+12025	Dios del destino
+12026	El que sufre sin fin
+12027	Dios de la fuerza
+12028	Dios de la verdad
+12029	Juicio justo
+12030	Enviado divino
+12031	3 bestias divinas
+12032	Cadáver de caballero
+12033	Guardián del huevo
+12043	Empuñadura enterrada
+12044	Cambio ante tus ojos
+12045	Hada moribunda 1
+12046	Hada moribunda 2
+12048	Objeto de hielo 1
+12049	Objeto de hielo 2
+12050	Monstruo de hielo
+12051	Náufrago 1
+12052	Náufrago 2
+12055	Fanático 1
+12056	Fanático 2
+12057	Fanático 3
+12058	Fanático 4
+12059	Fanático 5
+12060	Objeto de luz
+12061	Monstruo y sello
+12067	Objeto del cuarto 1
+12068	Objeto del cuarto 2
+12069	Objeto del cuarto 3
+12081	Taberna
+12082	Posada
+12083	Tienda
+12084	Templo
+12085	Castillo
+12086	Iglesia
+12232	Sube 2 la CA de todos los enemigos. Acumulable.
+12243	Ilumina el laberinto durante un tiempo.
+12245	Indica dónde están los personajes muertos.
+12246	Ilumina el laberinto sin límite de tiempo.
+12247	Cura a todo el grupo.
+12256	Castigo divino: gasta todo el poder y reduce a la mitad la vida enemiga.
+12257	Cura la vida de todo el grupo.
+12258	Revive con seguridad a un aliado muerto.
+12260	Igual que el aliento; también se reduce a la mitad con cada uso.
+12261	Paraliza con alta probabilidad a un enemigo.
+12262	Puede paralizar a una fila enemiga.
+12265	Aumenta la velocidad del grupo.
+12270	Multiplica x0,7 la resistencia mágica enemiga. Acumulable.
+12273	Al pactar, toma el nombre del monstruo
+12276	Reduce a la mitad la vida de los enemigos.
+12279	Copia por completo los objetos del jugador.
+12313	Su clase pasa a ser Guerrero
+12315	Su clase pasa a ser Clérigo
+12316	Su clase pasa a ser Ladrón
+12318	Su clase pasa a ser Alquimista
+12319	Su clase pasa a ser Herborista
+12322	Su clase pasa a ser Cazador
+12326	Su clase pasa a ser Chamán
+12327	Su clase pasa a ser Invocador
+12328	Su clase pasa a ser Sacerdotisa
+12329	Su clase pasa a ser Señor
+12330	Su clase pasa a ser Samurái
+12331	Su clase pasa a ser Ninja
+12337	Su raza pasa a ser Humano
+12346	Su raza pasa a ser Autómata
+12353	Recibe la protección de Ildraha
+12355	Recibe la protección de Rogera
+12356	Recibe la protección de Void
+12357	Recibe la protección de Naru
+12360	Su sexo pasa a ser hombre
+12361	Su sexo pasa a ser mujer
+12362	Su alineamiento pasa a Bueno
+12363	Su alineamiento pasa a Neutral
+12364	Su alineamiento pasa a Malvado
+12380	Los cambios de clase vuelven a 0.
+12381	Su aliento pasa a ser de fuego
+12383	Su aliento pasa a ser de hielo
+12384	Su aliento pasa a ser de rayo
+12385	Su aliento pasa a ser sagrado
+12387	Su aliento pasa a ser de sueño
+12388	Su aliento pasa a ser de veneno
+12389	Su aliento pasa a ser de parálisis
+12390	Su aliento pasa a ser de silencio
+12391	Su aliento pasa a ser de confusión
+12392	Su aliento pasa a ser de encanto
+12393	Su aliento pasa a ser de piedra
+12394	Su aliento pasa a ser de muerte
+12395	El tipo de aliento cambia al azar
+12397	Olvida todos los hechizos
+12398	Todos los mapas vuelven a estar sin explorar
+12401	Recupera todos los PM.
+12402	Todo el grupo recupera todos los PM.
+12403	Los PM quedan a 0.
+12404	Los PM de todo el grupo quedan a 0.
+12406	Muere
+12407	Queda reducido a cenizas
+12417	El usuario muere y pasa a Clérigo
+12424	Cambia las 2 primeras letras del nombre y apodo por "Calvo".
+12475	Recibe veneno
+12477	Todos
+12481	Queda paralizado
+12483	Afectado
+12486	Muerte instantánea
+12488	Combate contra un mímico
+12489	Te teletransporta a un punto al azar del piso
+11309	Golpe
+11310	Corte
+11311	Estocada
+11921	Estoc.
+11922	Corte
+11292	Faja
+11293	Faja sucia
+11269	Látigo de fuego
+11270	Hiedra espinosa
+11271	Bonten
+11272	Báculo de fuego
+11273	Bolas meteoro
+11274	Kunai
+11275	Shuriken
+11276	Espada venenosa
+11278	Wanyudo
+11280	Garras de mano
+11281	Garra de halcón
+11282	Espada famosa
+11283	Escudo maligno
+11284	Ala demoníaca
+11285	Yelmo estelar
+11286	Yelmo maligno
+11287	Traje ninja
+11288	Guantes ninja
+11289	Mitones
+11290	Tabi ninja
+11294	Talismán
+11295	Talismán exorcista
+11296	Talismán puro
+11297	Talismán sagrado
+11298	Talismán maldito
+11299	Talismán mágico
+11300	Talismán impío
+11301	Gran talismán divino
+11302	Antídoto
+11303	Cascabel kagura
+11304	Piedra azul mágica
+11305	Gota ilusoria
+11306	Flor del primer amor
+11307	Hierbajo
+11308	Roca
