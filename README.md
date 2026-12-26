@@ -65,6 +65,16 @@ En `tools/` están las herramientas hechas para esta traducción, reutilizables 
 
 Guía rápida en `tools/LEEME.md` y notas técnicas en `tools/NOTAS_Mps2.md`. Las traducciones (TSV) están en `traduccion/`.
 
+## Historial de cambios
+
+- **beta10:** nombres completos de objetos, hechizos y ayudas (sin abreviar: Golpe, Antídoto, Talismán sagrado…); unos 270 textos que estaban ocultos, ya traducidos (llaves, pisos, tarot, cambios de clase); coma corregida; arreglado un fallo que descolocaba columnas de las tablas.
+- **beta9:** letra estrecha de 7 píxeles: los textos ya no se salen de las cajas; diálogos repartidos de nuevo para aprovechar el espacio.
+- **beta8:** objetos que faltaban en tiendas y cofres; etiquetas de la ficha (Raza, Sexo, Edad…); descripción del primer evento; «días después» al entrar en la mazmorra.
+- **beta7:** avisos de instalar, guardar y cargar con Sí/No en español; nombres de quién habla; mensajes de combate, trampas y estados; «¡Ataque sorpresa!»; frases que quedaban a medias en japonés.
+- **beta6:** primera versión publicada.
+
+**Al actualizar:** si instalaste los datos del juego, bórralos (Datos guardados > instalación de Elminage Gothic); si no, el juego sigue usando los textos antiguos.
+
 ## Créditos
 
 - **Traducción, edición de imágenes y herramientas:** Glutenkill
