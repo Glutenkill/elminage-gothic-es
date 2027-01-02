@@ -1,0 +1,658 @@
+1	Árbol
+2	Volcán
+5	Guerrero humano
+7	Clérigo gnomo
+8	Ladrón hobbit
+11	Cazador elfo
+12	Gladiador bestia
+14	Valquiria elfa
+16	Samurái enano
+20	Hechicera
+24	Doncella
+37	HP actual
+38	HP máx.
+39	FUE
+40	INT
+41	PIEDAD
+42	VITALIDAD
+43	AGILIDAD
+46	Sueño
+47	Veneno
+48	Parálisis
+49	Silencio
+50	Confusión
+51	Encanto
+52	Petrificación
+53	Maldición
+54	Muerte
+55	Cenizas
+56	Habilidades de clase
+58	Resistencia mágica
+60	Clérigo
+61	Alquimia
+62	Invocación
+63	Recuperación de estados
+64	Recuperación por turno
+65	Aliento
+67	Ser mágico
+68	No muerto
+69	Espíritu
+70	Insecto
+71	Animal
+72	Quimera
+73	Espectro
+74	Demonio
+75	Dragón
+76	Guerrero
+77	Ladrón
+78	Bestia
+79	Gigante
+80	Ataque elemental
+81	Fuego
+82	Hielo
+83	Rayo
+84	Sagrado
+85	Oscuro
+86	Defensa elemental
+87	Efecto especial
+88	Decapitar
+90	Resistencia especial
+92	Cabeza
+93	Cuerpo
+94	Manos
+95	Pies
+97	Poción
+101	Remedio antiparálisis
+102	Caramelo de rocío
+103	Hierba calmante
+104	Cristal del primer amor
+105	Agua despetrificante
+106	Elixir de la vida
+108	El Loco
+110	La Emperatriz
+111	El Emperador
+112	Los Amantes
+113	El Carro
+114	La Justicia
+115	El Ermitaño
+118	La Muerte
+119	La Templanza
+120	La Estrella
+121	La Luna
+123	El Juicio
+124	El Mundo
+125	Molde humano
+126	Molde elfo
+128	Molde gnomo
+133	Molde títere
+137	Miedo
+225	Alcance ∞
+226	Aspirina
+227	Monstruo pactado 4
+228	Monstruo pactado 5
+229	Monstruo pactado 6
+230	Monstruo pactado 7
+236	S2 fondo
+239	Galería Desaporia
+240	P1 norte
+244	Ruinas Rosrulie
+247	Tumba real
+248	P1 oeste
+249	P1 este
+250	P2 oeste
+251	P2 este
+253	S2 norte
+256	Titán de la guerra antigua
+269	4.ª generación
+276	Sobre los dioses
+284	Alquimista
+285	Herborista
+286	Obispo
+287	Cazador
+288	Gladiador
+290	Sacerdotisa
+291	Invocador
+292	Valquiria
+293	Señor
+294	Samurái
+295	Ninja
+296	Hombre
+297	Mujer
+298	Bueno
+299	Neutral
+300	Malvado
+301	FUE
+302	PIE
+303	VIT
+304	AGI
+305	SUE
+306	Humano
+323	Hijo de monstruo
+325	Viejo de la mina
+329	Monstruo con tesoro
+331	Tesoro bajo el agua
+339	Árbol madre
+345	El fin del criado
+353	Prueba helada
+361	Recuerdo de madre
+373	El clan caído
+375	Mujer que llora
+379	El enemigo de Él
+411	Acero resistente
+427	Primer llanto antiguo
+434	Maestro de la belleza
+435	Último maestro
+438	Revelación divina
+455	Hechizo
+464	Equipo
+521	Tienda Kernel
+523	Templo Orses
+525	Castillo Bistel
+538	Pistas de alquimia
+551	Faro de las estrellas
+556	Historia registrada
+571	Ver personaje
+590	Forja
+592	Alquimia
+594	Desmontar
+633	Quitar maldición/Reparar
+665	Curar y recuperar
+721	Audiencia
+781	Cambiar nombre
+888	Volver
+958	Cambiar nombre de hechizos
+977	Nombres de hechizos
+1016	Libro de la nueva era
+1091	Objetos clave
+1236	Quitar maldición
+1237	Sin límite de carácter
+1239	Categoría
+1241	Espada
+1243	?Espada
+1244	Espada de cien filos
+1248	Espada larga oxidada
+1250	Espada vieja
+1257	Espada de hueso
+1258	Espada del trueno
+1268	Espada de espíritus
+1272	Espada sagrada
+1273	Espada del rey
+1275	Espada del sol
+1277	Espada hipercuerda
+1278	Espada helada
+1280	Espada del inframundo
+1281	Espada del rey dragón
+1286	Daga veloz
+1287	Daga ilusoria
+1290	Navaja del ermitaño
+1297	Katana
+1298	Tachi
+1299	?Katana
+1300	Karasu Tengu
+1301	Nenekirimaru
+1302	Muramasa
+1304	Ameshikō
+1305	Oboro
+1306	Murasame
+1307	Mataogros
+1309	Katana de jōnin
+1313	Kodachi
+1314	Kogarasumaru
+1315	Shinonome
+1316	Kotetsu
+1318	Heshikiri Hasebe
+1320	Katana danzante
+1321	Hirano Tōshirō
+1323	Fūton
+1324	Imanotsurugi
+1326	Nodachi
+1327	Monohoshizao
+1328	Kogitsune
+1329	Zanjaken
+1330	Onimaru
+1331	Dakikubi
+1332	Mikaboshi
+1333	Omokage
+1334	Iwatōshi
+1335	Kusanagi
+1339	Lanza
+1341	?Lanza
+1342	Lanza de hielo
+1343	Lanza espiral
+1345	Lanza de la santa
+1355	Lanza de almas
+1358	Antorcha
+1361	Asesino
+1363	Lanza larga
+1366	Lanza matadioses
+1367	Hacha
+1369	?Hacha
+1370	Hacha bárbara
+1374	Hachuela oxidada
+1375	Hacha de fuerza
+1378	?Hoz
+1384	Hacha de gigante
+1388	Hacha de los muertos
+1389	Hacha del emperador
+1390	Guadaña mortal
+1394	Hacha salvaje
+1396	Martillo
+1398	?Martillo
+1399	Martillo de molino
+1401	Kanasaibō
+1405	Gran destructor
+1414	Maza trituradora
+1424	Maza del apóstata
+1427	Maza azul mágica
+1428	Cazo de plata
+1434	Maza de serpiente
+1438	Garrote
+1440	?Garrote
+1444	Garrote de cristal
+1445	Garrote frenético
+1448	Rama del gran árbol
+1451	Mangual enfermo
+1452	Gohei
+1456	Garrote de confusión
+1457	Garrote diabólico
+1458	Vara mística
+1460	Shōin
+1463	Arco
+1465	?Arco
+1466	Arco de espíritus
+1472	Arco de hielo
+1473	Arco de fuerza
+1474	Arco de plata
+1477	Fuego mágico
+1481	Ugō
+1482	Arco de hada
+1483	Arco torcido
+1485	Arco de alondra
+1486	Arco del dios guerrero
+1489	Arco de la plaga
+1491	Látigo
+1493	?Látigo
+1494	Colmillo de serpiente
+1498	Látigo enredado
+1500	Amo del infierno
+1503	Yamata
+1507	Látigo de hada
+1509	Látigo seductor
+1510	Raikōben
+1511	Hiedra vieja
+1512	Látigo de la emperatriz
+1514	Látigo del silencio
+1516	Látigo del sello
+1517	Bastón
+1519	?Bastón
+1520	Bastón de hada
+1523	Bastón de mago
+1526	Bastón del gran papa
+1529	Bastón de la muerte
+1530	Arma
+1535	Mijin: Raijin
+1542	Brazo de la muerte
+1555	Colmillo blanco
+1558	Garra de demonio
+1559	Garra oscura
+1560	Libro
+1561	Libro grueso
+1562	?Libro
+1563	Escritura blanca
+1564	Libro más antiguo
+1565	Enciclopedia universal
+1566	Libro de espíritus
+1567	Escritura negra
+1568	Libro del juicio
+1575	Escudos
+1577	?Escudo
+1579	Escudo de la diosa
+1580	Escudo de la verdad
+1582	Escudo de ciempiés
+1588	Escudo torcido
+1589	Escudo vacío
+1591	Escudo de hueso
+1598	Escudo de hada
+1599	Escudo de espíritus
+1602	Escudo oxidado
+1603	Yelmos
+1605	?Yelmo
+1607	Yelmo sagrado
+1609	Yelmo viejo
+1610	Yelmo de oro
+1612	Gorro eléctrico
+1614	Yelmo de teletransporte
+1616	Yelmo de calavera
+1617	Gorro
+1618	Gorro de piel
+1619	?Gorro
+1621	Corona de espíritus
+1623	Laurel mágico
+1624	Gorro roto
+1625	Gorro sectario
+1626	Armaduras
+1628	?Armadura
+1629	Armadura de caballero
+1630	Armadura neutral
+1633	Armadura del derrotado
+1638	Armadura de ashigaru
+1640	Pectoral de la diosa
+1643	Pectoral demoníaco
+1647	Cota de malla helada
+1651	Cota de malla maldita
+1653	Armadura de cuero
+1655	?Armadura de cuero
+1656	Cuero endurecido
+1657	Guarda de cazador
+1660	Cuero podrido
+1661	Cuero de la ruina
+1662	Túnica
+1664	Ropa de hada
+1665	Túnica del blasón
+1666	Velo lunar
+1668	Túnica del dios serpiente
+1669	Guanteletes
+1671	?Guantes
+1672	Guanteletes de caballero
+1676	Guantes dañados
+1677	Guanteletes de la muerte
+1679	Guanteletes del bien
+1684	Guanteletes de la ruina
+1691	Guantes de hada
+1692	Guantes de maná
+1693	Guantes de fuego
+1695	Guantes rotos
+1697	Botas
+1699	?Botas
+1707	Espinilleras de esperanza
+1709	Espinilleras de veterano
+1714	Botas de cuero duro
+1717	Espinilleras del héroe
+1724	Zapatos de cristal
+1735	Manto de escarcha
+1739	Manto depravado
+1740	Alas de la ruina
+1746	Capa del sueño negro
+1754	Cinto corto
+1759	Cinto azul
+1761	Cinto de hueso
+1762	Faja del juicio
+1763	Taparrabos de tigre
+1764	Cinto negro de guerrero
+1765	Faja mística
+1766	Taparrabos carmesí
+1767	Faja seductora
+1768	Amuletos
+1770	Sello de fuego
+1774	Sello de hielo
+1778	Sello de rayo
+1782	Sello de luz
+1786	Sello oscuro
+1787	Sello oscuro +1
+1788	Sello oscuro +2
+1789	Sello oscuro +3
+1793	Sello arcoíris
+1794	Anillos
+1795	Anillo pobre
+1796	?Anillo
+1797	Anillo de hueso
+1798	Anillo del árbol sagrado
+1799	Anillo de diamante
+1800	Anillo oxidado
+1802	Anillo de ojo de gato
+1803	Anillo de curación
+1804	Anillo de la muerte
+1805	Anillo de la alianza
+1806	Anillo blanco
+1808	Anillo de ángel
+1811	Anillo de la vida
+1817	Anj de agilidad
+1821	Anj de devoción
+1825	Anj de sabiduría
+1826	Medicinas
+1827	?Medicina
+1828	Hierba universal
+1830	Kabuto lacado negro
+1831	Dō lacado negro
+1832	Kote lacado negro
+1833	Haidate lacado negro
+1834	Menpō lacado negro
+1836	Instrumentos
+1837	Flauta sagrada
+1838	?Instrumento
+1839	Arpa del sueño
+1840	Trompeta sorpresa
+1842	Maracas titiriteras
+1843	Tambor del terremoto
+1851	Pergaminos
+1852	Mapa mágico
+1853	?Pergamino
+1854	Material de alquimia
+1865	Piedra azul mágica +1
+1866	Piedra azul mágica +2
+1867	Orart triple
+1870	Piedra de molino
+1876	Objeto de alquimia
+1877	Fruto del aire
+1880	Campanilla de paloma
+1881	Campanilla de cuervo
+1882	Pincel de lana
+1883	Zapatillas de hueso
+1884	Molinillo de la muerte
+1886	Piedra filosofal
+1887	Trozo de estrella
+1888	Trozo de luna
+1891	Medalla de fuerza
+1892	Hierba mágica
+1893	Hierba del sol
+1894	Hierba del laberinto
+1898	Piel gruesa
+1899	Atacar
+1903	Ryūteki
+1962	Fragmento misterioso.
+1964	Material de mezcla.
+1969	Manjar del gran árbol
+1970	Llave de la mina
+1971	Llave de la mansión
+1973	Llave de la celda
+1974	Agua del lago subterráneo
+1975	Collar de recuerdo
+1976	Agua clara
+1977	Agua turbia
+1980	Estatua de hombre pez negro
+1981	Piedra brillante
+1983	Vasija brillante
+1984	Espejo roba almas
+1985	Llave del tesoro
+1988	Esternón del archimago
+1990	Costillas del archimago
+1993	Pelvis del archimago
+1996	Mineral de Meldor
+1997	Cueva luminosa
+1998	Mineral de granio
+2000	Dentro del titán
+2004	Ojo de monstruo
+2005	Elixir del sacerdote
+2006	Elixir del destino
+2007	Botas de piel de oveja
+2008	Espejo roto
+2010	Muñeca sin cabeza
+2028	Llave de oro
+2030	Bastón de mutación
+2034	Hechizos de mago
+2037	Hechizos de clérigo
+2040	Hechizos de alquimia
+2041	Hechizos de invocación
+2044	Ataque espiritual
+2045	Habilidad de ladrón +1
+2047	Ocultarse
+2048	Habilidad de ladrón
+2049	Primeros auxilios
+2052	Herboristería
+2053	Tasar
+2055	Ataque rápido
+2057	Persecución
+2059	Combo
+2062	Barrera
+2064	Resistencia especial +
+2066	Decapitar +
+2067	Alerta
+2069	Ataque físico +
+2072	Hechizos de clérigo +
+2074	Hechizos de alquimia +
+2077	Poder de hechizos +
+2084	Saber de elixires
+2086	Instinto de lucha
+2088	Estilo antiguo
+2089	Pacto de sangre
+2090	Arte de la lanza
+2093	Emboscada
+2096	Formación firme
+2100	Pacto espiritual
+2102	Esencia de la magia
+2108	Maldición
+2110	Pase furtivo
+2118	Ley de la tierra
+2119	Ley del hombre
+2120	Cocina
+2122	Venganza
+2126	Sabiduría
+2128	Bolsa mágica
+2132	Rito de guerra
+2134	Buen carácter
+2138	Puño ebrio
+2142	Bendición del sol
+2144	Canto de curación
+2146	Canto de ruina
+2148	Canto de guardia
+2150	Canto de esperanza
+2154	Pacto de almas
+2164	Contraataque
+2166	Nocturno
+2168	Mata golondrinas
+2170	Clon
+2172	Última defensa
+2176	Placer masoquista
+2178	Marca de ruina
+2180	Aliento +
+2182	Rugido del dragón
+2183	Anti-invocación
+2212	Mano derecha dorada
+2213	Mano izquierda dorada
+2214	Máscara del deseo
+2239	Caballero de la muerte
+2243	Koredo
+2258	Yuki-onna
+2261	Muñeco de nieve
+2267	Cucaracha de ámbar
+2272	Cordyceps
+2302	Quimera
+2309	Tenko
+2316	Fantasma
+2332	Espectro
+2364	Caballero blanco
+2365	Caballero dragón
+2381	Mifune
+2425	Hombre lagarto
+2427	Sargento kóbold
+2431	Caballero ogro
+2452	Insecto fosforescente
+2454	Nue
+2455	Fantasma del espejo
+2461	Polite la arquera
+2494	Sabueso infernal
+2527	Clérigo sometido
+2528	Chico caído
+2538	Alma errante
+2570	Niño misterioso
+2593	Mole enorme
+2596	Planta rara
+2598	Muñeco raro
+2601	Esqueleto
+2603	Pez feroz
+2605	Árbol maldito
+2606	Silueta con armadura
+2607	Roca que ataca
+2609	Agua que ataca
+2610	Aire que ataca
+2611	Fuego que ataca
+2612	Figura deslumbrante
+2613	Luz cegadora
+2614	Mujer en kimono
+2617	Aleteo rápido
+2618	Animal raro
+2620	Bestia erguida
+2621	Bestia que ataca
+2623	Gran serpiente
+2625	Figura borrosa
+2656	Hombre con armadura
+2657	Hombre en kimono
+2658	Mujer con armadura
+2659	Guerrero feroz
+2660	Hombre con cuero
+2663	Silueta rara
+2665	Ruido de cascos
+2668	Ser invisible
+2670	Sacerdote
+2671	Hombre de la iglesia
+2676	Minero de la gruta
+2681	Hada del gran árbol
+2683	Alma del sacerdote
+2686	Mujer que espera
+2687	Herrero experto
+2688	Guardián helado
+2689	Profeta de la tumba
+2737	Estatua del chico
+2738	Insecto gigante
+2739	Raíz del gran árbol
+2742	Muro que se acerca
+2744	Mercenario
+2745	Maestro
+2746	Sacerdote
+2747	Minero
+2748	Chica
+2749	Soldado
+2751	Herrero
+2752	Guardián
+2753	Profeta
+2754	Custodio
+2756	Madre
+2761	Campana siniestra
+2762	Hada moribunda
+2763	Bruja del volcán
+2764	Personaje misterioso
+2765	Altar celestial
+2770	Templo Rohagra
+2771	Castillo Ishmag
+2773	Plaza
+2774	Iglesia
+2782	Cuartel de guardia
+2783	Casa Mafdsalim
+2790	Yoshina
+2839	General
+2840	Lanza divina
+2841	Entrega
+2842	Genio
+2843	Rapidez
+2844	Carnívoro
+2845	Ingenuo
+2846	Curioso
+2883	Sobrenombre
+3012	Pactar
+3014	Volver
+3058	Nada
+3136	Se petrifica
+3137	Petrificado
+3181	Mod. agilidad
+3182	Mod. suerte
+3186	Aguja envenenada
+3188	Gas venenoso
+3189	Bomba
+3191	Maldición de cobra
+3192	Ojo de demonio
+3194	Caja de Pandora
+3199	Cueva
+3201	Galería
+3202	Cueva de hielo
+3203	Cueva del viento
+3204	Ruinas del agua

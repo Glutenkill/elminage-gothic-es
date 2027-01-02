@@ -1,0 +1,336 @@
+37	Sobresc
+38	Nuevo
+42	Mago
+43	Clérigo
+44	Alquimista
+45	Invocad
+85	-Almacén-
+86	Puños
+88	Hecho
+89	Pendien
+154	Quitar azul
+155	Igual
+162	Añadir
+460	Volver
+465	Establo
+467	Suite
+469	Tienda
+482	ganado
+483	perdido
+667	Reinten
+668	Cancel.
+730	Libre
+758	Gr.dich
+759	Dicha
+760	Algo
+761	Poca
+762	Giro
+763	Desgrac
+764	Fatal
+765	Atacar
+766	Hechizo
+767	Espec.
+768	Objeto
+769	Equipo
+770	Defensa
+771	Huir
+772	Sorpres
+773	Examin.
+775	Portal
+777	Abrir
+778	Marcharse
+779	Protec.
+780	Flotar
+781	Bendic.
+782	Alc.∞
+851	Ráfaga+
+852	Persec.
+858	duerme
+861	paralizado
+862	silenciado
+863	confuso
+865	hechizado
+866	petrificado
+870	Todos %s
+871	maldito
+872	maldijo
+873	murió
+874	en cenizas
+877	encontró
+884	Primeros a.
+898	A %s
+899	protege.
+904	falló
+906	lo logró
+910	se clonó
+917	Delante
+918	Detrás
+920	Arma
+921	Armad.
+925	oculto
+927	Barrera
+929	Reflejo
+945	resiste
+951	Del.riv
+952	Todos
+955	Aliento
+956	Sano
+957	Actual
+958	Nuevo
+974	Fallo
+975	Sin id.
+982	Libre
+983	Bien
+984	Mal
+1029	Fallo
+1036	Refleja
+1039	Absorbe
+1050	¡Impacto!
+1077	Augurio
+1098	0 El Loco
+1107	III Empera
+1109	IV Empera.
+1112	V El Papa
+1114	VI Amantes
+1117	VII Carro
+1120	VIII Just.
+1122	IX Ermitaño
+1126	XI Fuerza
+1137	XVI Torre
+1140	XVII Estre
+1143	XVIII Luna
+1164	¡Un cofre!
+1169	Pacto esp.
+1174	Retirada
+1185	Fallo
+1186	Pactado
+1244	Det.riv
+1245	Del.grupo
+1246	Det.grupo
+1248	Grupo
+1260	Alquim.
+1263	Cueva
+1264	Gruta
+1265	Árbol
+1266	Galería
+1267	Hielo
+1268	Cueva vto.
+1269	Sótano igl.
+1270	Ruinas agua
+1271	Cueva luz
+1272	Mansión
+1273	Tumba real
+1274	Volcán
+1275	Templo sub.
+1276	En el titán
+1277	Alambre
+1278	Grupo
+1287	Normal
+1288	Torneo
+1289	Duelo mág.
+1290	Mímico
+1291	Doble
+1293	INT
+1294	PIEDAD
+1295	VITAL.
+1296	AGILID.
+1297	SUERTE
+1298	FUE
+1299	PIE
+1300	VIT
+1301	AGI
+1302	SUE
+1303	Sagrado
+1304	Oscuro
+1305	Baja
+1306	Media
+1307	Alta
+1308	Seguro
+1309	Sueño
+1310	Veneno
+1311	Parál.
+1312	Silenc.
+1313	Confus.
+1314	Encanto
+1315	Piedra
+1316	Maldic.
+1317	Muerte
+1318	Cenizas
+1319	Miedo
+1320	Sano
+1321	Dormido
+1322	Envenenado
+1323	Paral.
+1324	Silenciado
+1325	Confuso
+1326	Hechizado
+1327	Petrif.
+1328	Maldito
+1329	Muerto
+1330	Cenizas
+1331	Miedo
+1332	Piedras
+1333	Aguja
+1335	Gas ven
+1336	Bomba
+1342	Cofreci
+1346	Decapit
+1348	Ocultar
+1349	Robar
+1350	Desarmar
+1352	Rapidez
+1353	Cocina
+1354	Maldic.
+1355	Venganz
+1356	Imitación
+1357	Rito guerra
+1358	Ki
+1360	Canto cura
+1361	Canto ruina
+1362	Canto guard
+1363	Canto esper
+1365	Muralla
+1366	Anti-in
+1367	Clon
+1368	Pacto alma
+1369	Tasar
+1370	 Ayuda
+1371	 Objeto
+1372	 Equipo
+1373	 Prot.
+1374	 Huir
+1375	 Pers.
+1377	Cofre
+1378	Ver tr.
+1379	Desarm.
+1381	Mutar
+1383	Princ.
+1384	Sec.
+1385	Acceso1
+1386	Acceso2
+1387	Acceso.
+1388	2 manos
+1389	Todo
+1390	Talism.
+1391	Cura
+1392	Panacea
+1394	Antídoto
+1399	Despetr
+1400	Aspirin
+1401	Loco
+1402	Papisa
+1403	Emperat
+1404	Emperad
+1405	Papa
+1406	Amantes
+1407	Carro
+1408	Justic.
+1409	Ermitañ
+1410	Fortuna
+1412	Muerte
+1413	Templan
+1414	Diablo
+1415	Sol
+1416	Juicio
+1417	Mundo
+1419	Neutral
+1420	Guerrer
+1421	Ladrón
+1422	Herbol.
+1423	Obispo
+1424	Cazador
+1425	Gladiad
+1426	Juglar
+1427	Valquir
+1428	Señor
+1429	Ninja
+1430	Vida
+1431	Cambio
+1432	Oscuro
+1433	Espacio
+1434	Ser
+1435	Boda
+1436	Sombra
+1448	Encanto
+1451	Inmune
+1452	Mitad daño
+1458	Humano
+1459	Elfo
+1460	Enano
+1461	Gnomo
+1466	Títere
+1467	Ogro
+1468	Goblin
+1469	Ser mágico
+1470	No muer
+1471	Espírit
+1472	Insecto
+1473	Animal
+1474	Quimera
+1475	Bestia
+1476	Gigante
+1477	Divino
+1479	?Espada
+1480	?Daga
+1481	?Katana
+1482	?Lanza
+1483	?Hacha
+1484	?Martil
+1485	?Maza
+1486	?Garrot
+1487	?Arco
+1488	?Látigo
+1489	?Bastón
+1490	?Arma
+1491	?Libro
+1492	?Escudo
+1493	?Yelmo
+1494	?Gorro
+1495	?Armad.
+1496	?Coraza
+1497	?Cota malla
+1498	?Cuero
+1499	?Túnica
+1500	?Guante
+1501	?Botas
+1502	?Manto
+1503	?Cinto
+1504	?Amuleto
+1505	?Anillo
+1506	?Anj
+1507	?Medic.
+1508	?Pergam
+1509	?Instr.
+1512	?Mater.
+1513	?Otros
+1516	?Hoz
+1517	Guantes
+1518	Botas
+1519	Dagas
+1520	Martill
+1521	Mazas
+1522	Garrote
+1523	Armas
+1524	Gorros
+1525	Pechera
+1526	Mallas
+1527	Cuero
+1528	Túnicas
+1529	Mantos
+1530	Cintos
+1531	Amuleto
+1532	Anillos
+1533	Anj
+1534	Pergam.
+1535	Instrum
+1537	Material
+1538	Otros
+1540	Místico
+1541	Valioso
+1542	Senda luz
+1543	Altar
+1545	Nublado
+1546	Despej.
+1547	Cubiert
+1548	Lluvia
+1556	Vida

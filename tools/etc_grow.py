@@ -36,6 +36,32 @@ for l in open(uni, encoding='utf-8').read().split('\n'):
     try: ids[t.encode('cp932')] = i
     except UnicodeEncodeError: pass
 TC, TL = load(cortos), load(largos)
+WRAP = {'EVENT_TEXT.CSV': 28}  # hojas cuyo texto el juego corta cada N bytes: se rellena con espacios para no partir palabras
+def wrapb(b, w):
+    words = b.split(b' '); lines = []; cur = b''
+    for x in words:
+        if not cur: cur = x
+        elif len(cur) + 1 + len(x) <= w: cur += b' ' + x
+        else: lines.append(cur); cur = x
+    lines.append(cur)
+    return b''.join(l.ljust(w) for l in lines[:-1]) + lines[-1]
+CUR = ['']
+# campos en inglés (ASCII) que también se traducen: fichero 'ascii_es.tsv' junto a este script si existe
+ASC = {}
+import os
+_f = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ascii_es.tsv')
+if len(sys.argv) and os.environ.get('ETC_ASCII'): _f = os.environ['ETC_ASCII']
+if os.path.exists(_f):
+    for l in open(_f, encoding='utf-8').read().split('\n'):
+        if '\t' in l: a_, b_ = l.split('\t', 1); ASC[a_.encode('ascii')] = b_
+def apply_ascii(plain):
+    if not ASC: return plain
+    o = bytearray(); last = 0
+    for m in re.finditer(rb'(?<=,)[^,\r\n"\x00]+(?=,)', plain):
+        s_ = m.group()
+        if s_ in ASC:
+            o += plain[last:m.start()] + e.enc(ASC[s_]); last = m.end()
+    return bytes(o + plain[last:])
 def apply(plain, tr, pad):
     o = bytearray(); last = 0; n = 0
     for m in re.finditer(rb'[^,\r\n"\x00]+', plain):
@@ -45,6 +71,7 @@ def apply(plain, tr, pad):
         if i is None or i not in tr: continue
         try: b = e.enc(tr[i])
         except Exception: continue
+        if CUR[0] in WRAP and len(b) > WRAP[CUR[0]]: b = wrapb(b, WRAP[CUR[0]])
         if pad:
             if len(b) > len(s): continue
             b = b + b' ' * (len(s) - len(b))
@@ -58,14 +85,31 @@ ents = [struct.unpack_from('<II16s', hdr, 0x18 + i*24) for i in range(cnt)]
 starts = sorted(o for o, s, n in ents) + [len(d)]
 grow = short = 0
 for idx, (off, sz, rn) in enumerate(ents):
-    name = rn.split(b'\0')[0].decode('ascii')
+    name = rn.split(b'\0')[0].decode('ascii'); CUR[0] = name
     plain = bytearray(d[off:off+sz]); xor_entry(plain, off, sz, name)
+    plain = bytearray(apply_ascii(bytes(plain)))
     room = min(x for x in starts if x > off) - off
     both = dict(TC); both.update(TL)
     new, n = apply(bytes(plain), both, False)
-    if n == 0: continue
+    if n == 0 and bytes(plain) == bytes(d[off:off+sz]) : continue
     if len(new) > room:
-        new, n = apply(bytes(plain), TC, True); short += 1
+        # no cabe todo: se aceptan los textos largos que menos crecen hasta llenar el hueco
+        base, _ = apply(bytes(plain), TC, True)
+        extra = room - len(base); cand = []
+        for i_, t_ in TL.items():
+            if i_ in TC:
+                try: g_ = len(e.enc(t_)) - len(e.enc(TC[i_]))
+                except Exception: continue
+            else: g_ = 0
+            cand.append((g_, i_))
+        cand.sort(); sel = dict(TC)
+        for lo in range(len(cand), -1, -1):
+            sel = dict(TC); sel.update({i_: TL[i_] for g_, i_ in cand[:lo]})
+            new, n = apply(bytes(plain), sel, False)
+            if len(new) <= room: break
+        else:
+            new, n = base, 0
+        short += 1
     else: grow += 1
     enc = bytearray(new); xor_entry(enc, off, len(new), name)
     d[off:off+room] = enc + b'\0' * (room - len(enc))

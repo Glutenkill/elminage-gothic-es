@@ -36,7 +36,7 @@ Queda en japonés, a propósito, para que todo se vea bien. Son textos que no ca
    - CRC32: `87A43969`
    - MD5: `287a287dc6ffa4bfd4fcc482842a08bd`
    - SHA-1: `746ba98f3e4d0d47d925d373f04258092e0d3ce1`
-2. Aplica `parche/Elminage_Gothic_ES_beta10.xdelta` con **xdelta** (Delta Patcher en PC, o UniPatcher en Android).
+2. Aplica `parche/Elminage_Gothic_ES_beta11.xdelta` con **xdelta** (Delta Patcher en PC, o UniPatcher en Android).
 3. Juega la ISO resultante.
 
 ## Dónde funciona
@@ -67,7 +67,8 @@ Guía rápida en `tools/LEEME.md` y notas técnicas en `tools/NOTAS_Mps2.md`. La
 
 ## Historial de cambios
 
-- **beta10:** nombres completos de objetos, hechizos y ayudas (sin abreviar: Golpe, Antídoto, Talismán sagrado…); unos 270 textos que estaban ocultos, ya traducidos (llaves, pisos, tarot, cambios de clase); coma corregida; arreglado un fallo que descolocaba columnas de las tablas.
+- **beta11:** etiquetas de la ficha y del combate en español (Raza, Sexo, Edad, FUE, INT, PIE…, escuelas de magia, tipos de criatura, estados); cabeceras de menús traducidas (NOMBRE, OBJETO, TIPO, CANT, LISTA DE EVENTOS, LISTA DE TRAMPAS…); nombres completos de objetos, clases, razas, tarot, estados y trampas; abreviaturas de clase y alineamiento en español; lista de músicas traducida; descripciones de eventos sin palabras partidas; habilidades que quedaban en japonés.
+- **beta11:** nombres completos de objetos, hechizos y ayudas (sin abreviar: Golpe, Antídoto, Talismán sagrado…); unos 270 textos que estaban ocultos, ya traducidos (llaves, pisos, tarot, cambios de clase); coma corregida; arreglado un fallo que descolocaba columnas de las tablas.
 - **beta9:** letra estrecha de 7 píxeles: los textos ya no se salen de las cajas; diálogos repartidos de nuevo para aprovechar el espacio.
 - **beta8:** objetos que faltaban en tiendas y cofres; etiquetas de la ficha (Raza, Sexo, Edad…); descripción del primer evento; «días después» al entrar en la mazmorra.
 - **beta7:** avisos de instalar, guardar y cargar con Sí/No en español; nombres de quién habla; mensajes de combate, trampas y estados; «¡Ataque sorpresa!»; frases que quedaban a medias en japonés.
